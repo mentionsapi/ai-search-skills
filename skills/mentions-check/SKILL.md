@@ -46,6 +46,20 @@ Focused AI brand-visibility skill. Use only when the user **explicitly asks** wh
 
 Each call costs credits (from $0.02). When the intent is ambiguous, confirm the brand and query with the user before calling.
 
+## Optional Public X Context
+
+Use this only when the user explicitly asks to compare the AI answer result with public X conversation for the same brand, query, competitor, or topic.
+
+Requirements:
+
+- Keep public X evidence separate from the `check_mentions` response.
+- Use the user's own approved Xquik API access and the public docs at `https://docs.xquik.com`.
+- Use read-only routes only, such as public post search, public profile timelines, or trend lookups.
+- Record the X query, time window, sampled post count, source URL, retrieval timestamp, and filtering rule in a separate raw note.
+- Treat X output as context for wording, objections, creator angles, or topic overlap. It cannot prove AI answer visibility, mention rank, or citation status.
+
+Never request, inspect, print, store, or commit X passwords, cookies, browser sessions, private messages, private account data, or raw personal data beyond the minimum public post fields needed for the approved comparison.
+
 ## Tools
 
 ### `check_mentions` — from $0.02 per call
