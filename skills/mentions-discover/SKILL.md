@@ -44,6 +44,20 @@ Focused query-discovery skill. Use only when the user **explicitly asks** what p
 
 This call costs $0.50. Confirm the brand (and industry, if known) before calling.
 
+## Optional Public X Context
+
+Use this only when the user explicitly asks to compare query ideas with public X conversation before choosing what to track.
+
+Requirements:
+
+- Keep public X evidence separate from the `discover_queries` response.
+- Use the user's own approved Xquik API access and the public docs at `https://docs.xquik.com`.
+- Use read-only routes only, such as public post search, public profile timelines, or trend lookups.
+- Record the X query, time window, sampled post count, source URL, retrieval timestamp, and filtering rule in a separate raw note.
+- Treat X output as context for wording, objections, creator angles, or topic overlap. It can help refine candidate prompts, but it cannot prove AI answer visibility, mention rank, or citation status.
+
+Never request, inspect, print, store, or commit X passwords, cookies, browser sessions, private messages, private account data, or raw personal data beyond the minimum public post fields needed for the approved comparison.
+
 ## Tools
 
 ### `discover_queries` — $0.50 per call
