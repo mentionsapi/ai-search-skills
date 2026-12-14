@@ -4,7 +4,7 @@ Source of truth: shared/mentionsapi_client.py. `python3 tools/sync_client.py` co
 skill as scripts/_mentionsapi.py so every skill folder stays self-contained (Claude.ai zips and
 single-skill installs can't import from outside their folder). Don't edit the copies.
 
-Python 3.8+ standard library only.
+Python 3.9+ standard library only.
 
 What it does:
 - Reads MENTIONSAPI_KEY (MENTIONSAPI_API_KEY also accepted). With no key, exits with code 2 and

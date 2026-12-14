@@ -8,7 +8,7 @@ description: Validate a startup or product idea from AI answers. Maps the questi
 Finds the questions in a market where no product owns the AI answer yet. When someone asks ChatGPT
 "what's the best tool for X", an open lane is a question where the engines disagree, cite weak sources,
 or name no clear winner. Those are the places a new product, or a new feature aimed at a narrower
-group, can get recommended. Python 3.8+ standard library only, so nothing needs installing.
+group, can get recommended. Python 3.9+ standard library only, so nothing needs installing.
 
 Skill files:
 - `scripts/map_problems.py`: free. Builds buyer questions from a niche, problems, audiences and

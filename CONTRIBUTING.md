@@ -4,7 +4,7 @@ Issues and pull requests are welcome.
 
 ## Ground rules
 
-- Skills must stay dependency-free: Python 3.8+ standard library only.
+- Skills must stay dependency-free: Python 3.9+ standard library only.
 - Each skill solves one specific problem. The free part must be useful on its own, with no API key.
 - The live MentionsAPI step is optional. Its default run must fit in 300 credits, and `--dry-run` must show the cost.
 - Never ask users to paste an API key into a chat. Keys come from the `MENTIONSAPI_KEY` environment variable.

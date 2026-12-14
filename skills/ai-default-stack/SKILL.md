@@ -8,7 +8,7 @@ description: Find out which tool ChatGPT and AI coding agents pick when a develo
 When a developer types "add transactional email to my Next.js app" into ChatGPT, Cursor or Claude Code, the
 assistant picks a tool and writes the install command. That pick is now a big part of how developer products
 get adopted, and almost nobody measures it. This skill checks whether your docs are easy for an agent to read
-and use, then (optionally) shows which tool ChatGPT actually reaches for in real tasks. Python 3.8+ standard
+and use, then (optionally) shows which tool ChatGPT actually reaches for in real tasks. Python 3.9+ standard
 library only.
 
 Skill files:

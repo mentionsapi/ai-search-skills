@@ -9,7 +9,7 @@ Finds AI answers you can take over. The free step reads a site and pulls out the
 covers, scores how searchable each one is, and shows which topics have no question-style page. The
 optional MentionsAPI step checks what Google's AI Overview cites for each question and ranks the ones
 where the cited source is weak. The output is a list of wins to go after, not a list of problems.
-Python 3.8+ standard library only.
+Python 3.9+ standard library only.
 
 Skill files:
 - `scripts/harvest_questions.py`: free. Crawls the sitemap (default cap 150 pages, robots.txt honoured)

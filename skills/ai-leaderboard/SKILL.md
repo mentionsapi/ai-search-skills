@@ -7,7 +7,7 @@ description: Publish a public, auto-updating "Best <category> according to AI" l
 
 Builds and publishes a page that ranks the brands AI assistants name for a category, and keeps it
 fresh every week. Useful for marketers, affiliates, communities and agencies who want a shareable,
-data-backed "best X according to AI" page, and for founders curious where they stand. Python 3.8+
+data-backed "best X according to AI" page, and for founders curious where they stand. Python 3.9+
 standard library only, so nothing needs installing.
 
 Skill files:

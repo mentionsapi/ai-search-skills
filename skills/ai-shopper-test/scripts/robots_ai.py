@@ -1,4 +1,4 @@
-"""robots.txt rules for AI crawlers and AI agents. Python 3.8+ standard library only.
+"""robots.txt rules for AI crawlers and AI agents. Python 3.9+ standard library only.
 
 Implements the parts of RFC 9309 that matter here: user-agent groups (several groups for the same
 agent are merged), the most specific matching group wins over `*`, the longest matching rule wins,

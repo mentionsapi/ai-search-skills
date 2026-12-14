@@ -8,7 +8,7 @@ description: Win one specific AI citation and prove it. When Google's AI Overvie
 A closed loop for one question: find the page the AI answer cites, compare it with the user's page,
 rewrite the user's page from a concrete brief, then re-check after 7+ days and show cited-then vs
 cited-now. The comparison and brief are free and local. The live recon and re-check use MentionsAPI.
-Python 3.8+ standard library only.
+Python 3.9+ standard library only.
 
 Skill files:
 - `scripts/compare_pages.py`: free. Compares the cited page with the user's page and writes `gap.md`

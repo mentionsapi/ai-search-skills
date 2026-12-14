@@ -1,7 +1,7 @@
 """Find the developer stack in text: install commands, imports, frameworks, package -> product.
 
 Used by docs_audit.py (on documentation pages) and default_stack.py (on AI answers).
-Python 3.8+ standard library only.
+Python 3.9+ standard library only.
 """
 
 import os

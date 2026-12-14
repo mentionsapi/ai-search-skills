@@ -6,7 +6,7 @@ description: Scan a website for text hidden from people but readable by AI assis
 # AI poisoning detector
 
 Finds text on a website that visitors can't see but AI assistants and crawlers can read, then shows whether
-AI engines repeat what it claims. It's a defensive tool: start with the user's own site. Python 3.8+ standard
+AI engines repeat what it claims. It's a defensive tool: start with the user's own site. Python 3.9+ standard
 library only, nothing to install.
 
 Skill files:

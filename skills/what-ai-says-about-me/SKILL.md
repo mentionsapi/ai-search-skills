@@ -6,7 +6,7 @@ description: The self background check. Shows what ChatGPT, Claude, Gemini, Perp
 # What AI says about me
 
 A background check you run on yourself: what do AI assistants say when someone asks who you are, and how
-do you fix what they get wrong? Python 3.8+ standard library only, nothing to install.
+do you fix what they get wrong? Python 3.9+ standard library only, nothing to install.
 
 Skill files:
 - `scripts/build_profile.py`: free. Reads the links the user gives (own site, GitHub via its public API, company

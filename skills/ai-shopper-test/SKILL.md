@@ -8,7 +8,7 @@ description: Test whether an AI shopping agent would shortlist and buy from you.
 People increasingly ask ChatGPT or Google AI Mode to "find me a CRM under $50 per seat for a 10-person agency"
 and buy from the shortlist they get. This skill answers one question for a SaaS or ecommerce brand: if someone
 asks an AI assistant to find a product in your category, at your price, for your buyer, do you make the
-shortlist, and if not, what knocked you out? Python 3.8+ standard library only.
+shortlist, and if not, what knocked you out? Python 3.9+ standard library only.
 
 Skill files:
 - `scripts/readiness.py`: free. Fetches the homepage, pricing page, robots.txt and sitemap and writes
