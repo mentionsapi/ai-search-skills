@@ -1,0 +1,14 @@
+{
+ "request_id": "410a4f8b-263c-41b3-a4f5-6368eb0aae10",
+ "mode": "ai_overview",
+ "query": "best transactional email api for a next.js app",
+ "brand": "Resend",
+ "providers": {},
+ "cost_cents": 0,
+ "errors": {
+  "ai_overview": {
+   "error": "upstream_unavailable",
+   "message": "The engine did not return an answer. Try again shortly."
+  }
+ }
+}

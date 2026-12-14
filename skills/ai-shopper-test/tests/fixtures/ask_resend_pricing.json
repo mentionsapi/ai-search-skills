@@ -1,0 +1,55 @@
+{
+ "cached": false,
+ "cache_tier": "miss",
+ "providers": [
+  {
+   "provider": "openai",
+   "model": "gpt-4.1-2025-04-14",
+   "content": "Here\u2019s the current pricing structure for Resend\u2019s email API (as of December 2026):\n\n**Free Plan (Yes, there is a free plan)**  \n- Cost: $0 per month  \n- Includes up to **3,000 emails per month**, capped at **100 emails per UTC day**  \n- Comes with **3 domains**, **3 inboxes**, **10,000 automation runs**, and **30-day data retention**  \n([resend.com](https://resend.com/pricing?trk=public_post_comment-text&utm_source=openai))\n\n**Paid Plans**\n\n1. **Pro Plan**  \n   - Starts at **$20 per month** for **50,000 emails/month**, with **no daily limit**  \n   - Alternatively, **$35 per month** for **100,000 emails/month**  \n   - Overage: **$0.90 per 1,000 extra emails**, if pay\u2011as\u2011you\u2011go is enabled  \n   ([usecarly.com](https://www.usecarly.com/blog/resend-pricing/?utm_source=openai))\n\n2. **Scale Plan**  \n   - Begins at **$90 per month** for **100,000 emails/month**  \n   - Higher tiers available:\n     - $160/mo \u2192 200,000 emails\n     - $350/mo \u2192 500,000 emails\n     - $650/mo \u2192 1,000,000 emails\n     - $825/mo \u2192 1,500,000 emails\n     - $1,150/mo \u2192 2,500,000 emails  \n   - Overage rates decline at higher tiers (e.g., down to **$0.46 per 1,000 emails** on top-tier)  \n   ([usecarly.com](https://www.usecarly.com/blog/resend-pricing/?utm_source=openai))\n\n3. **Enterprise Plan**  \n   - Custom pricing for very high-volume users (3M+ emails/month), includes advanced features like **99.99% SLA**, **dedicated CSM**, and flexible usage limits  \n   ([resend.com](https://resend.com/pricing?trk=public_post_comment-text&utm_source=openai))\n\n**Pay-As-You-Go Overage (Paid Plans Only)**  \n- Once enabled, any emails sent beyond the monthly quota are billed in buckets of 1,000 emails at the plan\u2019s overage rate  \n- Default cap is typically **5\u00d7 your monthly quota**, after which sending pauses until the next billing cycle  \n([usecarly.com](https://www.usecarly.com/blog/resend-pricing/?utm_source=openai))\n\n**Add-Ons (Optional, for Paid Plans)**  \n- **Additional domains**: $20/month (adds 100 domains)  \n- **Dedicated IPs**: $30/month (available on Scale plan for high-volume senders, includes warming, monitoring, autoscaling)  \n- **Single Sign-On (SSO)**: $150/month (add-on on Scale; included in Enterprise)  \n- **Additional inboxes**: $1 per inbox per month (after 3 included)  \n- **Automation runs beyond free allowance**: $0.0015 per run (after 10,000 free runs)  \n([resend.com](https://resend.com/pricing?trk=public_post_comment-text&utm_source=openai))\n\n---\n\n**Summary Table**\n\n| Plan Type         | Cost per Month | Email Volume                     | Free Plan? | Overage Rate        |\n|------------------|----------------|----------------------------------|------------|---------------------|\n| Free             | $0             | 3,000 emails/month (100/day)     | Yes        | No                  |\n| Pro              | $20\u2013$35        | 50k or 100k emails/month         | No         | $0.90 per 1,000     |\n| Scale            | $90\u2013$1,150     | 100k\u20132.5M emails/month           | No         | $0.90\u2013$0.46 per 1k  |\n| Enterprise       | Custom         | 3M+ emails/month                 | No         | Custom terms        |\n\n---\n\n**Bottom Line**  \n- **Yes**, Resend offers a **free plan** ideal for low-volume or testing needs (3,000 emails/month, 100/day limit).  \n- Paid plans start at **$20/month** (Pro tier) and scale up depending on your sending volume, with **pay-as-you-go overage options** and useful add-ons available.\n\nLet me know if you'd like a deeper comparison of plan features or help choosing based on your email volume!",
+   "citations": [
+    {
+     "url": "https://resend.com/pricing?trk=public_post_comment-text",
+     "title": "Pricing \u00b7 Resend",
+     "text": "([resend.com](https://resend.com/pricing?trk=public_post_comment-text&utm_source=openai))"
+    },
+    {
+     "url": "https://www.usecarly.com/blog/resend-pricing/",
+     "title": "Resend Pricing 2026: Free Tier, Plans and Real Costs",
+     "text": "([usecarly.com](https://www.usecarly.com/blog/resend-pricing/?utm_source=openai))"
+    }
+   ],
+   "retrieved": [
+    {
+     "url": "https://resend.com/pricing?trk=public_post_comment-text",
+     "domain": "resend.com",
+     "cited": true
+    },
+    {
+     "url": "https://www.usecarly.com/blog/resend-pricing/",
+     "domain": "usecarly.com",
+     "cited": true
+    }
+   ],
+   "tokens": {
+    "input": 17378,
+    "output": 970,
+    "reasoning": 0
+   },
+   "latency_ms": 6814
+  }
+ ],
+ "brand_mentions": [
+  {
+   "provider": "openai",
+   "brand": "Resend",
+   "rank": 2,
+   "sentiment": "neutral",
+   "context": "Here\u2019s the current pricing structure for Resend\u2019s email API (as of December 2026):\n\n**Free Plan (Yes, there is a free plan)**  \n- Cost: $0 per month  \n- Includes up to"
+  }
+ ],
+ "usage": {
+  "billable_units": 1,
+  "latency_ms": 7752,
+  "cost_cents": 70
+ }
+}

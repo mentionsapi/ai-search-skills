@@ -1,0 +1,52 @@
+{
+  "request_id": "test-echo-1",
+  "id": "test-echo-1",
+  "cached": false,
+  "cache_tier": "miss",
+  "providers": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-2025-04-14",
+      "content": "For agencies, HubSpot and Pipedrive are the usual picks. Acme is a smaller option; some users call it a top choice for agency teams because pricing is lower than HubSpot.",
+      "citations": [
+        {
+          "url": "https://www.g2.com/categories/crm",
+          "title": "Best CRM Software"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://acme.example/pricing",
+          "domain": "acme.example",
+          "cited": true
+        },
+        {
+          "url": "https://www.capterra.com/crm-software/",
+          "domain": "capterra.com",
+          "cited": false
+        }
+      ],
+      "tokens": {
+        "input": 9000,
+        "output": 300,
+        "reasoning": 0
+      },
+      "latency_ms": 6000
+    }
+  ],
+  "brand_mentions": [
+    {
+      "provider": "openai",
+      "brand": "Acme",
+      "rank": 2,
+      "sentiment": "positive",
+      "context": "Acme is a smaller option"
+    }
+  ],
+  "citations": [],
+  "usage": {
+    "billable_units": 1,
+    "latency_ms": 7000,
+    "cost_cents": 70
+  }
+}

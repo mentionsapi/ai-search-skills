@@ -1,0 +1,30 @@
+{
+ "mode": "ai_overview",
+ "query": "how do I stop my puppy biting my hands when I pet him",
+ "brand": "no-brand-tracked",
+ "cost_cents": 15,
+ "providers": {
+  "ai_overview": {
+   "mentioned": false,
+   "rank": null,
+   "context": "",
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": [],
+   "citations": [
+    {
+     "url": "https://www.reddit.com/r/puppy101/comments/abc123/puppy_wont_stop_biting_2021/",
+     "title": "Puppy won't stop biting (2021) : r/puppy101"
+    },
+    {
+     "url": "https://www.quora.com/How-do-I-stop-my-puppy-from-biting",
+     "title": "How do I stop my puppy from biting? - Quora"
+    },
+    {
+     "url": "https://www.example-pets.com/2019/04/puppy-biting-tips/",
+     "title": "Puppy biting tips"
+    }
+   ]
+  }
+ }
+}

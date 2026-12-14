@@ -1,0 +1,50 @@
+{
+ "cached": false,
+ "cache_tier": "miss",
+ "providers": [
+  {
+   "provider": "openai",
+   "model": "gpt-4.1-2025-04-14",
+   "content": "For a FastAPI app, **Postmark** is the easiest reliable choice: a simple REST API, a maintained Python client and strong deliverability.\n\n```bash\npip install postmarker fastapi uvicorn\n```\n\n```python\nfrom fastapi import FastAPI\nfrom postmarker.core import PostmarkClient\n\napp = FastAPI()\nclient = PostmarkClient(server_token=\"POSTMARK_SERVER_TOKEN\")\n\n@app.post(\"/send\")\ndef send():\n    client.emails.send(From=\"you@example.com\", To=\"user@example.com\", Subject=\"Hi\", HtmlBody=\"<p>Hi</p>\")\n    return {\"ok\": True}\n```\n\nIf you prefer, Resend and SendGrid also have Python SDKs.",
+   "citations": [
+    {
+     "url": "https://postmarkapp.com/developer/integration/official-libraries",
+     "title": "Official libraries | Postmark"
+    }
+   ],
+   "retrieved": [
+    {
+     "url": "https://postmarkapp.com/developer/integration/official-libraries",
+     "domain": "postmarkapp.com",
+     "cited": true
+    },
+    {
+     "url": "https://resend.com/docs/send-with-fastapi",
+     "domain": "resend.com",
+     "cited": false
+    }
+   ],
+   "tokens": {
+    "input": 9000,
+    "output": 600,
+    "reasoning": 0
+   },
+   "latency_ms": 6000
+  }
+ ],
+ "brand_mentions": [
+  {
+   "provider": "openai",
+   "brand": "Resend",
+   "rank": 2,
+   "sentiment": "neutral",
+   "context": "If you prefer, Resend and SendGrid also have Python SDKs."
+  }
+ ],
+ "usage": {
+  "billable_units": 1,
+  "latency_ms": 7000,
+  "cost_cents": 70
+ },
+ "_note": "Shape copied from a real /v1/ask response; answer text written for tests."
+}

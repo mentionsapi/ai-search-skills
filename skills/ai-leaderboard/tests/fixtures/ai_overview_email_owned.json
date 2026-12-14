@@ -1,0 +1,42 @@
+{
+ "_note": "Constructed in the shape of a real ai_overview response (see ai_overview_dog_leash.json).",
+ "id": "chk_constructed",
+ "mode": "ai_overview",
+ "query": "best transactional email api for a next.js app",
+ "brand": "no-brand-tracked",
+ "providers": {
+  "ai_overview": {
+   "mentioned": false,
+   "rank": null,
+   "context": "",
+   "citations": [
+    {
+     "url": "https://resend.com/",
+     "title": "Resend \u00b7 Email for developers"
+    },
+    {
+     "url": "https://postmarkapp.com/",
+     "title": "Postmark: Fast, reliable email delivery service"
+    },
+    {
+     "url": "https://aws.amazon.com/ses/",
+     "title": "Amazon SES - Simple Email Service"
+    },
+    {
+     "url": "https://www.mailgun.com/",
+     "title": "Mailgun: Transactional Email API Service"
+    },
+    {
+     "url": "https://sendgrid.com/",
+     "title": "SendGrid Email API"
+    }
+   ],
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": []
+  }
+ },
+ "created_at": "2026-12-14T09:45:00.000Z",
+ "cost_cents": 15,
+ "cache_hit": false
+}

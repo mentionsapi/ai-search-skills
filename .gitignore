@@ -6,8 +6,10 @@ __pycache__/
 venv/
 .DS_Store
 node_modules/
-dist/
 build/
 *.log
 .vscode/
 .idea/
+.mentionsapi-cache/
+audits/
+runs/

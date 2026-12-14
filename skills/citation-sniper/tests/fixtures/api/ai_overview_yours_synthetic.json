@@ -1,0 +1,26 @@
+{
+ "mode": "ai_overview",
+ "query": "what is the best no pull harness for a large dog",
+ "brand": "leashlab",
+ "cost_cents": 15,
+ "providers": {
+  "ai_overview": {
+   "mentioned": true,
+   "rank": 2,
+   "context": "... LeashLab's guide ...",
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": [],
+   "citations": [
+    {
+     "url": "https://www.leashlab.com/blog/best-no-pull-harness",
+     "title": "Best no-pull harness for large dogs | LeashLab"
+    },
+    {
+     "url": "https://www.akc.org/expert-advice/training/no-pull-harness/",
+     "title": "No-pull harnesses explained"
+    }
+   ]
+  }
+ }
+}

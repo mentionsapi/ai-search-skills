@@ -1,0 +1,42 @@
+{
+ "_note": "Constructed in the shape of a real ai_overview response (see ai_overview_dog_leash.json).",
+ "id": "chk_constructed",
+ "mode": "ai_overview",
+ "query": "best transactional email api for a next.js app",
+ "brand": "no-brand-tracked",
+ "providers": {
+  "ai_overview": {
+   "mentioned": false,
+   "rank": null,
+   "context": "",
+   "citations": [
+    {
+     "url": "https://www.brevo.com/products/transactional-email/",
+     "title": "Transactional Email Service | Brevo"
+    },
+    {
+     "url": "https://www.reddit.com/r/nextjs/comments/1abcd/which_email_service_do_you_use/",
+     "title": "Which email service do you use? : r/nextjs"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=abc123",
+     "title": "Send emails from Next.js in 5 minutes"
+    },
+    {
+     "url": "https://www.webdevlist.com/blog/best-email-apis-2023",
+     "title": "10 Best Email APIs for Developers in 2023"
+    },
+    {
+     "url": "https://sendgrid.com/en-us/pricing",
+     "title": "Pricing and Plans | SendGrid"
+    }
+   ],
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": []
+  }
+ },
+ "created_at": "2026-12-14T09:45:00.000Z",
+ "cost_cents": 15,
+ "cache_hit": false
+}

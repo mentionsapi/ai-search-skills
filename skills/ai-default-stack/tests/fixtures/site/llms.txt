@@ -1,0 +1,10 @@
+# Acme Mail
+
+> Email API for developers. SDKs for Node.js, Python and Go.
+
+## Docs
+
+- [Quickstart](https://acme.dev/docs/quickstart): install the SDK and send an email
+- [Next.js](https://acme.dev/docs/send-with-nextjs): App Router route handler
+- [Python](https://acme.dev/docs/send-with-python): FastAPI and Django
+- [OpenAPI](https://acme.dev/openapi.json)

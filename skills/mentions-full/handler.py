@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 
 API_BASE = "https://api.mentionsapi.com"  # hardcoded: the API key is never sent to any other host
-USER_AGENT = "llm-mentions-skills/1.0.0 (+https://github.com/mentionsapi/llm-mentions-skills)"
+USER_AGENT = "ai-search-skills/1.1.0 (+https://github.com/mentionsapi/ai-search-skills)"
 TIMEOUT_SECONDS = 60
 
 SIGNUP_URL = "https://mentionsapi.com/signup"
@@ -35,7 +35,7 @@ def _key():
     if not k:
         raise RuntimeError(
             "MENTIONSAPI_KEY environment variable is not set. "
-            "Sign up free (no card, $1 credit) at " + SIGNUP_URL + ", "
+            "Sign up free (300 credits, no card) at " + SIGNUP_URL + ", "
             "mint a key at " + KEYS_URL + ", then export MENTIONSAPI_KEY=lvk_live_..."
         )
     return k
@@ -56,7 +56,7 @@ def _http_error(e):
     if e.code == 402:
         return {
             "error": "insufficient_balance",
-            "detail": "MentionsAPI wallet is empty. Top up ($5 minimum) at " + BILLING_URL + ".",
+            "detail": "Out of MentionsAPI credits. Subscribe or top up at " + BILLING_URL + ".",
             "top_up_url": BILLING_URL,
             "http_status": 402,
             "body": detail,
@@ -178,7 +178,7 @@ def watch_brand(
     webhook_secret: shared secret for HMAC signature verification (>= 16 chars)
     interval:       "hourly" | "daily" | "weekly" (default "daily")
     trigger_on:     subset of ["mention_added","mention_removed","rank_changed","citation_changed"]
-    Billed per scheduled run ($1/run).
+    Billed per scheduled run (see https://mentionsapi.com/pricing).
     """
     if not query or not brand:
         return {"error": "invalid_argument", "detail": "query and brand are required."}

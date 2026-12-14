@@ -1,0 +1,9 @@
+{
+  "index.html": "https://acme.dev/",
+  "docs.html": "https://acme.dev/docs",
+  "docs__quickstart.html": "https://acme.dev/docs/quickstart",
+  "docs__send-with-nextjs.html": "https://acme.dev/docs/send-with-nextjs",
+  "docs__send-with-python.html": "https://acme.dev/docs/send-with-python",
+  "robots.txt": "https://acme.dev/robots.txt",
+  "llms.txt": "https://acme.dev/llms.txt"
+}

@@ -5,7 +5,7 @@ description: Discover the queries worth tracking for a brand's AI visibility —
 license: MIT-0
 author: MentionsAPI
 homepage: https://mentionsapi.com
-repository: https://github.com/mentionsapi/llm-mentions-skills
+repository: https://github.com/mentionsapi/ai-search-skills
 tags:
   - mentionsapi
   - geo
@@ -38,15 +38,15 @@ Focused query-discovery skill. Use only when the user **explicitly asks** what p
 
 **Do NOT use when:**
 
-- The user already has a specific query and wants to check it — use [`mentions-check`](https://github.com/mentionsapi/llm-mentions-skills/tree/main/skills/mentions-check) instead
+- The user already has a specific query and wants to check it — use [`mentions-check`](https://github.com/mentionsapi/ai-search-skills/tree/main/skills/mentions-check) instead
 - A brand is mentioned in passing without a request to build a tracking set
 - The user has not signaled they want query suggestions
 
-This call costs $0.50. Confirm the brand (and industry, if known) before calling.
+This call costs 165 credits. Confirm the brand (and industry, if known) before calling.
 
 ## Tools
 
-### `discover_queries` — $0.50 per call
+### `discover_queries` — 165 credits per call
 
 Return a ranked set of candidate queries to track for a brand, spanning informational, commercial, and comparison intents.
 
@@ -75,15 +75,15 @@ Feed the returned `query` strings into `mentions-check` (or `mentions-full`'s `c
 
 ## Authentication
 
-Set `MENTIONSAPI_KEY` to your MentionsAPI key (format `lvk_live_...`). Free key with $1 credit at <https://mentionsapi.com/signup> — no card.
+Set `MENTIONSAPI_KEY` to your MentionsAPI key (format `lvk_live_...`). Free key with 300 credits at <https://mentionsapi.com/signup> — no card.
 
 ## Pricing
 
-**Pay-as-you-go. No subscriptions, no monthly tiers, credits never expire.** $1 free signup credit, $5 minimum top-up. `discover_queries` is $0.50 per call regardless of `count`. Failed calls are not billed.
+300 free credits on signup, no card. Then $5/month for 1,000 credits, or $54/year for 12,000, with top-up packs. `discover_queries` is 165 credits per call regardless of `count`. Failed calls are refunded.
 
 ## Errors
 
-Every call returns a Python dict. On success it's the API response; on failure it has an `error` key (`auth_required`, `auth_invalid`, `insufficient_balance`, `rate_limit_exceeded`, `network`). See the [full skill](https://github.com/mentionsapi/llm-mentions-skills/tree/main/skills/mentions-full) for the complete error contract.
+Every call returns a Python dict. On success it's the API response; on failure it has an `error` key (`auth_required`, `auth_invalid`, `insufficient_balance`, `rate_limit_exceeded`, `network`). See the [full skill](https://github.com/mentionsapi/ai-search-skills/tree/main/skills/mentions-full) for the complete error contract.
 
 ## API reference
 

@@ -1,79 +1,107 @@
-# llm-mentions-skills
+# ai-search-skills
 
-**Agent skills for AI brand-visibility tracking.** Drop-in skills that let any agent check whether a brand is mentioned, ranked, and cited across ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews, Google AI Mode, and Bing Copilot — over the [MentionsAPI REST API](https://mentionsapi.com).
+**Agent skills that each fix one AI search problem.** Every skill does real work for free on your machine: it crawls your site, reads your docs, parses your pages or maps a market. Then, if you want, it shows what ChatGPT, Gemini, Perplexity and Google's AI answers actually say, using [MentionsAPI](https://mentionsapi.com/?utm_source=github&utm_medium=skill&utm_campaign=ai-search-skills&utm_content=readme).
 
-Free to start — [grab a key](https://mentionsapi.com/signup) ($1 free credit, no card required) and you're measuring AI visibility from Claude, ChatGPT, Cursor, or your own agent loop in under two minutes.
+Works in Claude Code, Claude.ai, Cursor, Codex and any agent that reads `SKILL.md`. Python standard library only, so nothing to install. MIT-0 licensed.
 
-Pure Python standard library. No dependencies. MIT-0 licensed.
+## The skills
+
+| Skill | The question it answers | Free, no key | Live check (credits) |
+|---|---|---|---|
+| [`citation-sniper`](skills/citation-sniper) | Which questions in my niche can I actually win in Google's AI Overviews? | Maps the real questions your site covers and the topics with no question page | Ranks a snipe list of questions where Google's AI answer cites something weak, like an old Reddit thread (225) |
+| [`citation-heist`](skills/citation-heist) | Google's AI answer cites my competitor's page. How do I become the cited one? | Compares their page with yours and writes a rewrite brief | Finds who's cited on 3 surfaces (85), then re-checks after 7 days for a before/after (85) |
+| [`ai-default-stack`](skills/ai-default-stack) | When a developer asks AI to "add email/auth/payments to my app", which tool does it pick? | Audits your docs for AI agents: llms.txt, AI crawler rules, copy-paste quickstart, OpenAPI, MCP | Shows the tool ChatGPT picks by default per task and the tutorials behind it (300) |
+| [`ai-shopper-test`](skills/ai-shopper-test) | Would an AI shopping agent shortlist and buy from us? | Checks your homepage and pricing the way AI agents read them: pass/warn/fail per check | Runs real buyer tasks in ChatGPT and Google AI Mode, with a pass/fail verdict and what knocked you out (290) |
+| [`open-lanes`](skills/open-lanes) | Is there room for a new product here, or does someone own the AI answer? | Builds a buyer question map for the niche with a scoring rubric | Scores each question: open lane, contested or owned, based on engine disagreement and weak sources (250) |
+| [`ai-leaderboard`](skills/ai-leaderboard) | Which brands does AI recommend in my category, week after week? | Sets up a static leaderboard site plus a weekly GitHub Action (demo data included) | Collects real rankings from ChatGPT and Google and publishes the page (250 per refresh) |
+| [`ai-poisoning-detector`](skills/ai-poisoning-detector) | Is there hidden text on my site telling AI assistants what to say? | Scans for CSS-hidden instructions, invisible Unicode, comments, cloaking to AI bots and hacked-site spam | Checks whether ChatGPT and Google repeat the planted claims (190) |
+| [`what-ai-says-about-me`](skills/what-ai-says-about-me) | What does AI tell a recruiter or investor who asks about me? | Builds your fact sheet from your own pages and audits your profiles for inconsistencies | Asks ChatGPT, Claude, Gemini, Perplexity and Google, then flags wrong facts and namesake mix-ups (265). Runs on yourself only. |
+| [`google-spam-checker`](https://github.com/mentionsapi/google-spam-checker) | Is my site at risk from Google's spam and core updates? | Crawls the site and writes a prioritized fix report | Checks whether Google's AI answers cite you for your own questions (250). Lives in its own repo. |
+
+Every default live run fits in the **300 free credits** new MentionsAPI accounts get, with no card. Each script has `--dry-run` to show the exact cost first, and `--max-credits` to cap spending.
+
+### API toolkit skills
+
+For agents that should call MentionsAPI directly:
+
+| Skill | What it does |
+|---|---|
+| [`mentions-full`](skills/mentions-full) | Check mentions, ranks and citations across 7 AI surfaces, discover queries, compare brands, watch for changes |
+| [`mentions-check`](skills/mentions-check) | One tool: check a brand on one or all AI surfaces |
+| [`mentions-discover`](skills/mentions-discover) | Suggest the queries worth tracking for a brand |
 
 ## Install
 
-```bash
-# Claude Code, Cursor, Cline, etc. — open `skills` CLI, installs straight from this repo
-npx skills add mentionsapi/llm-mentions-skills --all
-# or pick one: npx skills add mentionsapi/llm-mentions-skills --skill mentions-full
-
-# OpenClaw / ClawHub — published to the ClawHub registry
-npx clawhub@latest install mentions-full   # also: mentions-check, mentions-discover
-
-# Hermes Agent — direct from this GitHub repo
-hermes skills install mentionsapi/llm-mentions-skills/skills/mentions-full
-```
-
-## Skills in this repo
-
-| Skill | Purpose | Cost |
-|---|---|---|
-| [`mentions-full`](skills/mentions-full) | Complete AI-visibility toolkit — check mentions, discover queries, compare brands, watch for changes | from $0.02/call |
-| [`mentions-check`](skills/mentions-check) | Single-call brand-visibility check across 8 AI surfaces | from $0.02/call |
-| [`mentions-discover`](skills/mentions-discover) | Suggest ~50 queries worth tracking for a brand | $0.50/call |
-
-Install the bundled `mentions-full` for agents that need broad coverage. Install the focused variants when you want minimum tool surface.
-
-## Authentication
-
-Set the `MENTIONSAPI_KEY` environment variable to your MentionsAPI key (format `lvk_live_...`).
+**Claude Code**
 
 ```bash
-export MENTIONSAPI_KEY="lvk_live_..."
+/plugin marketplace add mentionsapi/ai-search-skills
+/plugin install citation-sniper@ai-search-skills
 ```
 
-**[Get a free key in 30 seconds](https://mentionsapi.com/signup)** — $1 free credit, no card required. The same key works for these skills, the [hosted MCP server](https://www.npmjs.com/package/@mentionsapi/mcp), and direct REST calls.
+Or install every skill at once with `/plugin install ai-search-skills@ai-search-skills`.
+
+**Cursor, Codex, Claude Code, Cline and other agents** (via the open `skills` CLI)
+
+```bash
+npx skills add mentionsapi/ai-search-skills --skill citation-sniper
+npx skills add mentionsapi/ai-search-skills --all
+```
+
+**Claude.ai**
+
+Download a skill's zip from [`dist/`](dist), for example [`citation-sniper.zip`](dist/citation-sniper.zip), then upload it under Settings → Capabilities → Skills, with code execution turned on. Claude.ai's sandbox may block fetching websites: every crawling skill can read saved HTML instead (`--from-dir`). For the live check, add `api.mentionsapi.com` to the sandbox's allowed domains.
+
+**By hand**
+
+Copy a folder from `skills/` into your agent's skills directory, for example `~/.claude/skills/citation-sniper`.
+
+Then ask in plain words, for example: *"Which questions can we win in Google's AI Overviews? Our site is example.com."*
+
+## How each skill works
+
+1. **The free part runs locally.** It reads your site, docs or pages and writes `report.md`-style files plus JSON and CSV in `runs/<skill>/`.
+2. **The agent adds its own read**, clearly labelled as its opinion and not a measurement.
+3. **It offers one live check**, naming your real questions and the credit cost. If you say no, it drops it.
+4. **With a key, it measures.** The scripts call MentionsAPI and write the findings next to the free report.
+
+No key yet? The script stops with exit code 2 and prints the signup link. Nothing is spent.
+
+```bash
+export MENTIONSAPI_KEY=lvk_live_...   # https://mentionsapi.com/signup?utm_source=github&utm_medium=skill&utm_campaign=ai-search-skills&utm_content=readme
+```
+
+Set the key as an environment variable. Don't paste it into a chat. The skills also accept `MENTIONSAPI_API_KEY`.
 
 ## Pricing
 
-**Pay-as-you-go. No subscriptions, no monthly tiers, credits never expire.**
+- **300 free credits** on signup, no card.
+- **$5/month** for 1,000 credits, or **$54/year** for 12,000, plus top-up packs.
+- Credits per live call: Google AI Overview 15, Bing Copilot 15, ChatGPT 35, Gemini 35, Google AI Mode 35, Perplexity 85, all six live engines 165. A full ChatGPT answer through the model API: about 80; four engines at once: 250.
+- Surfaces that fail to answer are refunded.
 
-- **$1 free signup credit** — no card required
-- **$5 minimum top-up** — wallet balance, billed per call in real time
+Full details: [mentionsapi.com/pricing](https://mentionsapi.com/pricing?utm_source=github&utm_medium=skill&utm_campaign=ai-search-skills&utm_content=readme).
 
-| `mentions_check` mode | Cost | What it hits |
-|---|---|---|
-| `quick` | $0.02 | All 4 LLM APIs in parallel (ChatGPT, Claude, Gemini, Perplexity) |
-| `ai_overview` | $0.05 | Google AI Overviews block |
-| `bing_copilot` | $0.05 | Bing Copilot |
-| `chatgpt_live` | $0.10 | Live ChatGPT UI scrape (fan-out + entities) |
-| `gemini_live` | $0.10 | Live Gemini UI scrape |
-| `ai_mode` | $0.10 | Google AI Mode |
-| `perplexity_live` | $0.25 | Live Perplexity UI scrape (citations + fan-out) |
-| `all_live` | $0.50 | All 6 live UI surfaces in one call |
+## Repo layout
 
-Other tools: `discover` $0.50/call · `compare` $1.50/call · `watch` $1/run. Failed calls are not billed.
+```
+skills/<name>/          SKILL.md, scripts/, references/, tests/
+shared/                 mentionsapi_client.py, the one API client (copied into each skill's scripts/)
+tools/sync_client.py    copies the shared client into every skill
+tools/run_tests.py      runs every skill's offline tests
+tools/build_dist.py     builds dist/<skill>.zip for Claude.ai
+```
 
-## Source
+Each skill folder is self-contained, so it works when installed on its own. Don't edit `scripts/_mentionsapi.py` in a skill; edit `shared/mentionsapi_client.py` and run `python3 tools/sync_client.py`.
 
-- API reference: <https://mentionsapi.com/docs/api/check> · OpenAPI: <https://mentionsapi.com/openapi.json>
-- Hosted MCP server (alternative to these skills): `npx @mentionsapi/mcp`
-- Quickstart: <https://mentionsapi.com/docs/quickstart>
-
-## Issues and contributions
+## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: [SECURITY.md](SECURITY.md).
 
 ## License
 
-[MIT No Attribution](LICENSE). Fork, ship, sublicense — no attribution required.
+[MIT No Attribution](LICENSE).
 
 ## Independence and trademarks
 
-MentionsAPI is an independent service and is not affiliated with, endorsed by, or sponsored by OpenAI, Anthropic, Google, Microsoft, or Perplexity. "ChatGPT" is a trademark of OpenAI; "Claude" of Anthropic; "Gemini" and "AI Overviews" of Google; "Copilot" of Microsoft; "Perplexity" of Perplexity AI. All product names are the property of their respective owners.
+MentionsAPI is made by the author of these skills. It is an independent service, not affiliated with, endorsed by or sponsored by OpenAI, Anthropic, Google, Microsoft or Perplexity. "ChatGPT" is a trademark of OpenAI; "Claude" of Anthropic; "Gemini" and "AI Overviews" of Google; "Copilot" of Microsoft; "Perplexity" of Perplexity AI.

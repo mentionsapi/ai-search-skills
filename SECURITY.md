@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Email **security@mentionsapi.com** with the subject line `SECURITY: llm-mentions-skills`. Please do not open public issues for security reports.
+Email **security@mentionsapi.com** with the subject line `SECURITY: ai-search-skills`. Please do not open public issues for security reports.
 
 We will acknowledge receipt within 72 hours and aim to publish a fix or mitigation within 14 days for confirmed issues.
 

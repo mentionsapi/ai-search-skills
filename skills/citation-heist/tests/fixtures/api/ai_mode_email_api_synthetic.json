@@ -1,0 +1,31 @@
+{
+ "request_id": "648ca781-0585-48bb-bfa6-48adb6c73804",
+ "mode": "ai_mode",
+ "query": "best transactional email api for a next.js app",
+ "brand": "Resend",
+ "providers": {
+  "ai_mode": {
+   "mentioned": true,
+   "rank": 25,
+   "context": "Resend is a common pick for Next.js apps",
+   "citations": [
+    {
+     "url": "https://dreamlit.ai/blog/best-email-api-providers",
+     "title": "Best Email API Providers in 2026: 8 APIs Compared"
+    },
+    {
+     "url": "https://www.sequenzy.com/blog/best-transactional-email-services",
+     "title": "The 24 Best Transactional Email Services in 2026"
+    },
+    {
+     "url": "https://resend.com/docs/send-with-nextjs",
+     "title": "Resend Next.js documentation"
+    }
+   ],
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": []
+  }
+ },
+ "cost_cents": 35
+}

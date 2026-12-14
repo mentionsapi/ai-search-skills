@@ -1,0 +1,54 @@
+{
+ "mode": "chatgpt_live",
+ "query": "Find me a CRM under $20 per seat per month for a 10-person sales team.",
+ "brand": "Pipedrive",
+ "providers": {
+  "chatgpt": {
+   "mentioned": false,
+   "rank": null,
+   "context": "",
+   "citations": [
+    {
+     "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+     "title": "Zoho CRM Pricing"
+    },
+    {
+     "url": "https://smartmarketinsight.com/blog/best-crm-small-business-under-50",
+     "title": "Best CRM for Small Businesses in 2026: 7 Options Under $50/Month"
+    }
+   ],
+   "retrieved": [
+    {
+     "url": "https://closefa.st/blog/best-crm-tools-for-small-agencies",
+     "domain": "closefa.st",
+     "cited": false,
+     "title": "8 Best CRM Tools for Small Marketing Agencies (2026) - CloseFast"
+    }
+   ],
+   "fan_out": [
+    "best CRM under $20 per seat 10 person sales team 2026 pricing"
+   ],
+   "brand_entities": [
+    {
+     "name": "HubSpot",
+     "category": "software"
+    },
+    {
+     "name": "Zoho CRM",
+     "category": "software"
+    },
+    {
+     "name": "Freshsales",
+     "category": "software"
+    }
+   ],
+   "sponsored": [],
+   "model": "gpt-6"
+  }
+ },
+ "created_at": "2026-12-14T09:39:23.781Z",
+ "duration_ms": 16679,
+ "cost_cents": 35,
+ "cache_hit": false,
+ "_note": "Real chatgpt_live response shape; content adapted to a CRM task for tests."
+}

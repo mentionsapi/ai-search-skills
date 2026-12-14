@@ -1,0 +1,31 @@
+{
+  "request_id": "test-aio-priya",
+  "id": "chk_test",
+  "mode": "ai_overview",
+  "query": "Priya Raman founder of Fernleaf Analytics",
+  "brand": "Priya Raman",
+  "providers": {
+    "ai_overview": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Priya Raman is the co-founder of Fernleaf Analytics, a Bengaluru-based retail forecasting startup. She previously worked at Brightwave Labs.",
+      "citations": [
+        {
+          "url": "https://priyaraman.dev/",
+          "title": "Priya Raman"
+        },
+        {
+          "url": "https://www.google.com/search?q=priya+raman&ibp=oshop",
+          "title": "shopping"
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [],
+      "sponsored": []
+    }
+  },
+  "created_at": "2026-12-14T09:40:26.705Z",
+  "duration_ms": 30000,
+  "cost_cents": 15,
+  "cache_hit": false
+}

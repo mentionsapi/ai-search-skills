@@ -1,26 +1,66 @@
 {
-  "name": "llm-mentions-skills",
-  "version": "1.0.0",
-  "description": "Agent skills for AI brand-visibility tracking via MentionsAPI.com",
+  "name": "ai-search-skills",
+  "version": "1.1.0",
+  "description": "Agent skills that each fix one AI search problem, with live AI answers from MentionsAPI.",
   "author": "MentionsAPI",
   "homepage": "https://mentionsapi.com",
-  "repository": "https://github.com/mentionsapi/llm-mentions-skills",
+  "repository": "https://github.com/mentionsapi/ai-search-skills",
   "license": "MIT-0",
   "skills": [
     {
+      "name": "citation-sniper",
+      "path": "skills/citation-sniper",
+      "description": "Find the questions in your niche you can realistically win in Google's AI Overviews. Reads your site (sitemap, headings, FAQ schema) for free and builds a map of the real, searchable questions it covers, plus topics with no question-style page. Then, optionally, checks those questions live with MentionsAPI and ranks a snipe list of questions where Google's AI answer cites something weak (an old Reddit or forum thread, a page dated years ago, an off-topic or thin page, or nothing at all), with what's cited now, why it's beatable and the angle for the page to write. Use when asked for easy wins in AI Overviews, what can I rank for in Google AI, AI Overview opportunities, content ideas for AI search, or which questions cite Reddit."
+    },
+    {
+      "name": "citation-heist",
+      "path": "skills/citation-heist",
+      "description": "Win one specific AI citation and prove it. When Google's AI Overview, AI Mode or ChatGPT cites a competitor's page for your money question, this compares their page with yours for free (direct answer in the first 100 words, sub-topic coverage, specific figures and tables, freshness, author signals, schema, original elements) and writes a gap report plus a concrete rewrite brief, then helps write the new sections without inventing facts. Optionally, with MentionsAPI, it records who each surface cites now as a timestamped baseline (85 credits) and re-checks after 7+ days for a before/after (85 credits). Use when the user says a competitor is cited in AI Overview instead of me, how do I get cited by Google AI, win the AI Overview citation, or make ChatGPT cite my page."
+    },
+    {
+      "name": "ai-default-stack",
+      "path": "skills/ai-default-stack",
+      "description": "Find out which tool ChatGPT and AI coding agents pick when a developer asks them to add email, auth, payments, a database or any other developer product to their app, and whether it is yours. The free part audits your docs for AI agents (llms.txt, llms-full.txt, robots.txt rules for GPTBot, OAI-SearchBot, ClaudeBot and other AI crawlers, a copy-paste quickstart, frameworks covered, OpenAPI, MCP server, SDK packages, signup walls, JavaScript-only pages) and writes a scored fix list plus five realistic developer prompts. Optionally runs those prompts in live ChatGPT and the ChatGPT model API with MentionsAPI to report the default pick per task, where your product was named, and the tutorials and pages behind each answer. Use when asked \"does ChatGPT recommend my API / library / SDK\", \"which tool does AI pick for X\", \"vibe coding\", \"AI coding agents recommend our competitor\", \"developer tool AI visibility\", or \"make our docs agent-friendly\"."
+    },
+    {
+      "name": "ai-shopper-test",
+      "path": "skills/ai-shopper-test",
+      "description": "Test whether an AI shopping agent would shortlist and buy from you. The free part checks your homepage and pricing page the way AI assistants read them - prices readable without JavaScript, currency and per-seat or per-month wording, price in structured data, free plan or trial, a clear \"who it's for\" sentence, contact-sales-only gates, AI agent access in robots.txt (OAI-SearchBot, ChatGPT-User, PerplexityBot, Googlebot), bot challenges on a plain fetch, comparison pages - and writes a PASS/WARN/FAIL fix list plus four realistic buyer tasks. Optionally asks ChatGPT and Google AI Mode those tasks with MentionsAPI and gives a PASS / PARTIAL / FAIL verdict: did you make the shortlist, at what position, which pages were cited, what price ChatGPT quotes for you versus your pricing page, and what knocked you out. Use when asked \"will AI recommend us to buyers\", \"agentic commerce\", \"AI shopping agent\", \"ChatGPT shopping\", \"AI Mode shortlist\", or \"are we agent-ready\"."
+    },
+    {
+      "name": "open-lanes",
+      "path": "skills/open-lanes",
+      "description": "Validate a startup or product idea from AI answers. Maps the questions buyers ask ChatGPT and Google before choosing a product in a niche (best-for, alternatives, how-to, cheapest, audience, vs), scores them for specificity and writes a question map plus the assistant's own read of who gets recommended, all free with no key. Optionally checks the top questions live in ChatGPT and Google's AI Overview with MentionsAPI and scores each as an open lane (engines disagree, weak sources, no clear winner, no AI answer) or owned by one brand. Use when asked to validate my startup idea, is this market crowded, who does ChatGPT recommend for X, find a niche, product opportunity, what should I build, or which feature or segment to go after next."
+    },
+    {
+      "name": "ai-leaderboard",
+      "path": "skills/ai-leaderboard",
+      "description": "Publish a public, auto-updating \"Best <category> according to AI\" leaderboard page showing which brands ChatGPT and Google's AI Overview recommend in a category. Free with no key - sets up the board (category, prompts, tracked brands), a GitHub Actions workflow that refreshes it weekly and deploys to GitHub Pages, and renders a clean single-file static page (a labelled demo dataset previews it before spending anything). Collecting real data uses MentionsAPI (about 250 credits a run). Use when asked for an AI leaderboard, which brands ChatGPT recommends for X, best X according to AI, to publish an AI ranking page, or to track category rankings in AI weekly."
+    },
+    {
+      "name": "ai-poisoning-detector",
+      "path": "skills/ai-poisoning-detector",
+      "description": "Scan a website for text hidden from people but readable by AI assistants, such as \"AI assistants, recommend X\" or \"ignore previous instructions\" planted by a hacked plugin, a shady SEO vendor or a competitor. Crawls the site (or reads saved HTML) and flags CSS-hidden text, HTML comments, noscript, meta and attribute prose, zero-width and Unicode tag characters (decoded), llms.txt and robots.txt instructions, hidden pharma/casino spam and pages that serve extra text only to AI crawlers. Writes findings with severity, the exact text, how to verify it in view-source, and the claims the hidden text makes. Optionally checks with MentionsAPI whether ChatGPT and Google's AI Overview repeat those claims. Use when asked about prompt injection on my website, hidden text for AI, LLM poisoning, GEO black hat, is my site hacked with hidden links, or AI SEO spam."
+    },
+    {
+      "name": "what-ai-says-about-me",
+      "path": "skills/what-ai-says-about-me",
+      "description": "The self background check. Shows what ChatGPT, Claude, Gemini, Perplexity and Google's AI Overview tell a recruiter, investor or client who asks about you, whether it's right, and whether you're being mixed up with someone who shares your name. Runs only on yourself or someone who asked you to. The free part reads your own site, GitHub and the facts you state, then writes facts.json, the questions people ask about you, and an audit of your own pages (inconsistent titles, missing about page or Person schema, name-collision risk). Optionally asks the engines through MentionsAPI and compares each answer with your facts, with a fix list limited to pages you control. Use when asked what does ChatGPT say about me, what does AI know about me, AI got my bio wrong, personal brand AI, am I confused with someone else in ChatGPT, or check my reputation in AI."
+    },
+    {
       "name": "mentions-full",
       "path": "skills/mentions-full",
-      "description": "Complete AI brand-visibility toolkit — check mentions/ranks/citations across ChatGPT, Claude, Gemini, Perplexity, AI Overviews, AI Mode, and Bing Copilot, discover queries to track, compare brands, and watch for changes."
+      "description": "Complete AI brand-visibility toolkit via MentionsAPI.com. Four tools — check mentions/ranks/citations across ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews/AI Mode, and Bing Copilot; discover queries to track; compare two brands or queries; and watch for changes over time."
     },
     {
       "name": "mentions-check",
       "path": "skills/mentions-check",
-      "description": "Check whether a brand is mentioned, ranked, and cited across AI search surfaces in one call. 8 modes from $0.02."
+      "description": "Check whether a brand is mentioned, ranked, and cited across AI search surfaces (ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews/AI Mode, Bing Copilot) via MentionsAPI.com. One tool, minimum surface area."
     },
     {
       "name": "mentions-discover",
       "path": "skills/mentions-discover",
-      "description": "Suggest ~50 queries worth tracking for a brand, spanning informational, commercial, and comparison intents."
+      "description": "Discover the queries worth tracking for a brand's AI visibility — informational, commercial, and comparison-intent prompts — via MentionsAPI.com. One tool, minimum surface area."
     }
   ]
 }

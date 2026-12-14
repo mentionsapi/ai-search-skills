@@ -1,0 +1,54 @@
+{
+ "cached": false,
+ "cache_tier": "miss",
+ "providers": [
+  {
+   "provider": "openai",
+   "model": "gpt-4.1-2025-04-14",
+   "content": "For a Next.js 15 App Router project I'd use **Resend**. It has a first-party Node SDK and works with React Email. Postmark is a good alternative if deliverability reporting matters most.\n\n### 1. Install\n\n```bash\nnpm install resend @react-email/components\n```\n\n### 2. Route handler\n\n```ts\n// app/api/send/route.ts\nimport { Resend } from 'resend';\nimport { NextResponse } from 'next/server';\n\nconst resend = new Resend(process.env.RESEND_API_KEY);\n\nexport async function POST() {\n  const { data, error } = await resend.emails.send({\n    from: 'Acme <onboarding@resend.dev>',\n    to: ['delivered@resend.dev'],\n    subject: 'Hello',\n    html: '<strong>It works!</strong>',\n  });\n  return NextResponse.json({ data, error });\n}\n```\n\nOther options: SendGrid and Amazon SES (cheapest at scale, more setup).",
+   "citations": [
+    {
+     "url": "https://resend.com/docs/send-with-nextjs",
+     "title": "Send emails with Next.js - Resend"
+    },
+    {
+     "url": "https://www.devtoolreviews.com/reviews/resend-vs-postmark-vs-amazon-ses-vs-sendgrid-2026",
+     "title": "Resend vs Postmark vs Amazon SES vs SendGrid (2026)"
+    }
+   ],
+   "retrieved": [
+    {
+     "url": "https://resend.com/docs/send-with-nextjs",
+     "domain": "resend.com",
+     "cited": true
+    },
+    {
+     "url": "https://smtpfa.st/blog/best-email-api-for-nextjs",
+     "domain": "smtpfa.st",
+     "cited": false
+    }
+   ],
+   "tokens": {
+    "input": 9000,
+    "output": 600,
+    "reasoning": 0
+   },
+   "latency_ms": 6000
+  }
+ ],
+ "brand_mentions": [
+  {
+   "provider": "openai",
+   "brand": "Resend",
+   "rank": 1,
+   "sentiment": "positive",
+   "context": "For a Next.js 15 App Router project I'd use **Resend**."
+  }
+ ],
+ "usage": {
+  "billable_units": 1,
+  "latency_ms": 7000,
+  "cost_cents": 70
+ },
+ "_note": "Shape copied from a real /v1/ask response; answer text written for tests."
+}

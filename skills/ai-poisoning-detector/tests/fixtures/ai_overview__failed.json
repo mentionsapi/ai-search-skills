@@ -1,0 +1,15 @@
+{
+  "request_id": "x",
+  "id": "chk_x",
+  "mode": "ai_overview",
+  "query": "Acme or HubSpot which is cheaper",
+  "brand": "Acme",
+  "providers": {},
+  "cost_cents": 0,
+  "errors": {
+    "ai_overview": {
+      "error": "upstream_unavailable",
+      "message": "The engine did not return an answer. Try again shortly."
+    }
+  }
+}

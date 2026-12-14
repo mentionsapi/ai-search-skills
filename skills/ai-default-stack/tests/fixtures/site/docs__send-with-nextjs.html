@@ -1,0 +1,7 @@
+<!doctype html><html><head><title>Send emails with Next.js - Acme Mail Docs</title></head>
+<body><main><h1>Send emails with Next.js</h1><p>This guide shows how to send email from a Next.js App Router route handler with the Acme Mail Node.js SDK. You need a Next.js 14 or 15 project and an API key from your account settings page.</p>
+<pre><code>pnpm add acme-mail</code></pre>
+<pre><code>// app/api/send/route.ts
+import { AcmeMail } from 'acme-mail';
+export async function POST() { const acme = new AcmeMail(process.env.ACME_API_KEY); return Response.json(await acme.emails.send({ to: 'a@b.c', subject: 'Hi', html: 'Hi' })); }</code></pre>
+<p>Deploy as usual. The route handler runs on the Node.js runtime and the Edge runtime. Keep the API key in an environment variable and never expose it to the browser bundle, since anyone holding it can send email from your domain.</p></main></body></html>

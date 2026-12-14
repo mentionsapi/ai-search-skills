@@ -1,0 +1,41 @@
+{
+ "mode": "ai_mode",
+ "query": "best crm for a 10 person marketing agency under $50 per seat",
+ "brand": "HubSpot",
+ "providers": {
+  "ai_mode": {
+   "mentioned": true,
+   "rank": 25,
+   "context": "* (client pipeline tracking, agency project delivery, or cold outreach)\n- **Must-have integrations** (Google Workspace, HubSpot/Mailchimp, Slack, invoicing tools)\n- **Billing preference** (annual commitment vs. month-to-month flexibility)",
+   "citations": [
+    {
+     "url": "https://monday.com/pricing",
+     "title": "monday.com pricing and plans"
+    },
+    {
+     "url": "https://www.pipedrive.com/en/pricing",
+     "title": "Pipedrive pricing"
+    },
+    {
+     "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+     "title": "Zoho CRM Pricing"
+    },
+    {
+     "url": "https://retailbox-automation.com/blog/zoho-crm-pricing",
+     "title": "Zoho CRM Pricing in 2026: Every Edition, the Free Plan and Zoho One"
+    },
+    {
+     "url": "https://smartmarketinsight.com/blog/best-crm-small-business-under-50",
+     "title": "Best CRM for Small Businesses in 2026: 7 Options Under $50/Month"
+    }
+   ],
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": []
+  }
+ },
+ "created_at": "2026-12-14T09:39:23.490Z",
+ "duration_ms": 16640,
+ "cost_cents": 35,
+ "cache_hit": false
+}

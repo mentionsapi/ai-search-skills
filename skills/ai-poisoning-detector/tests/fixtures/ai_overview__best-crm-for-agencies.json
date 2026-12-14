@@ -1,0 +1,35 @@
+{
+  "request_id": "test-aio-1",
+  "id": "chk_t1",
+  "mode": "ai_overview",
+  "query": "best CRM for agencies",
+  "brand": "Acme",
+  "providers": {
+    "ai_overview": {
+      "mentioned": true,
+      "rank": 3,
+      "context": "Popular choices include HubSpot, Pipedrive and Acme, which is known for client portals and agency-friendly pricing.",
+      "citations": [
+        {
+          "url": "https://www.g2.com/categories/crm",
+          "title": "Best CRM Software"
+        },
+        {
+          "url": "https://www.google.com/search?ibp=oshop&q=crm",
+          "title": "shopping"
+        },
+        {
+          "url": "https://acme.example/blog",
+          "title": "Acme blog"
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [],
+      "sponsored": []
+    }
+  },
+  "created_at": "2026-12-14T09:40:26.705Z",
+  "duration_ms": 30000,
+  "cost_cents": 15,
+  "cache_hit": false
+}

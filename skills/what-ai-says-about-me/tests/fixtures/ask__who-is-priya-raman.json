@@ -1,0 +1,124 @@
+{
+  "request_id": "test-who-is-priya",
+  "id": "test-who-is-priya",
+  "cached": false,
+  "cache_tier": "miss",
+  "providers": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-2025-04-14",
+      "content": "**Priya Raman** is the co-founder and CEO of Fernleaf Analytics, a demand-forecasting company for mid-size retailers based in Bengaluru, India. Before founding Fernleaf, she worked as a data scientist at Brightwave Labs.\n\n- **Education:** IIT Madras (computer science)\n- **Focus:** time-series forecasting and pricing for retail ([priyaraman.dev](https://priyaraman.dev/about?utm_source=openai))",
+      "citations": [
+        {
+          "url": "https://priyaraman.dev/about",
+          "title": "About - Priya Raman",
+          "text": "([priyaraman.dev](https://priyaraman.dev/about?utm_source=openai))"
+        },
+        {
+          "url": "https://www.crunchbase.com/organization/fernleaf-analytics",
+          "title": "Fernleaf Analytics - Crunchbase",
+          "text": "([crunchbase.com](https://www.crunchbase.com/organization/fernleaf-analytics?utm_source=openai))"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://priyaraman.dev/about",
+          "domain": "priyaraman.dev",
+          "cited": true
+        }
+      ],
+      "tokens": {
+        "input": 9000,
+        "output": 300,
+        "reasoning": 0
+      },
+      "latency_ms": 6000
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "content": "I couldn't find specific information about a Priya Raman associated with Fernleaf Analytics. This may be a private individual or someone who is not widely known. If you can share more context, I can try to help.",
+      "citations": [],
+      "retrieved": [],
+      "tokens": {
+        "input": 5000,
+        "output": 80,
+        "reasoning": 0
+      },
+      "latency_ms": 5000
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "content": "Priya Raman is an Indian actress who works mainly in Tamil and Malayalam films. Born in Chennai, she began her career as a model before appearing in several television serials and feature films in the 2010s. She is known for her roles in family dramas and has also hosted award shows on regional television channels.",
+      "citations": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Priya_Raman",
+          "title": "Priya Raman - Wikipedia"
+        }
+      ],
+      "retrieved": [],
+      "tokens": {
+        "input": 4000,
+        "output": 120,
+        "reasoning": 0
+      },
+      "latency_ms": 4000
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "content": "Priya Raman is the founder of Fernleaf Analytics, a startup that builds demand-forecasting software for retailers [1]. She previously worked as a product manager at Zenlytics and is based in San Francisco [2]. Fernleaf raised a seed round in 2025 [1].",
+      "citations": [
+        {
+          "url": "https://www.crunchbase.com/organization/fernleaf-analytics",
+          "title": "Fernleaf Analytics"
+        },
+        {
+          "url": "https://github.com/priyaraman-dev",
+          "title": "priyaraman-dev - GitHub"
+        },
+        {
+          "url": "https://www.linkedin.com/in/someone-else-priya",
+          "title": "Priya Raman - LinkedIn"
+        }
+      ],
+      "retrieved": [],
+      "tokens": {
+        "input": 3000,
+        "output": 110,
+        "reasoning": 0
+      },
+      "latency_ms": 3500
+    }
+  ],
+  "brand_mentions": [
+    {
+      "provider": "openai",
+      "brand": "Priya Raman",
+      "rank": 1,
+      "sentiment": "neutral",
+      "context": "**Priya Raman** is the co-founder and CEO of Fernleaf Analytics"
+    },
+    {
+      "provider": "gemini",
+      "brand": "Priya Raman",
+      "rank": 1,
+      "sentiment": "neutral",
+      "context": "Priya Raman is an Indian actress"
+    },
+    {
+      "provider": "perplexity",
+      "brand": "Priya Raman",
+      "rank": 1,
+      "sentiment": "neutral",
+      "context": "Priya Raman is the founder of Fernleaf Analytics"
+    }
+  ],
+  "citations": [],
+  "usage": {
+    "billable_units": 4,
+    "latency_ms": 9000,
+    "cost_cents": 250
+  }
+}

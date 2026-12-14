@@ -1,0 +1,9 @@
+<!doctype html><html><head><title>Quickstart - Acme Mail Docs</title></head>
+<body><nav><a href="/docs">Introduction</a></nav>
+<main><h1>Quickstart</h1><p>Send your first email in two minutes. Install the Node.js SDK and set your API key in an environment variable.</p>
+<pre><code>npm install acme-mail</code></pre>
+<p>Then send an email from your server code:</p>
+<pre><code>import { AcmeMail } from 'acme-mail';
+const acme = new AcmeMail(process.env.ACME_API_KEY);
+await acme.emails.send({ from: 'you@example.com', to: 'user@example.com', subject: 'Hi', html: '&lt;p&gt;Hi&lt;/p&gt;' });</code></pre>
+<p>That is all you need. The response contains the email id, which you can use to look up delivery events later. Read the Next.js guide for a full example inside an App Router route handler, or the Python guide for FastAPI and Django.</p></main></body></html>

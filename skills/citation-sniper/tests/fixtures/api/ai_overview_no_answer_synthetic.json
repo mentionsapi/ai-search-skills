@@ -1,0 +1,18 @@
+{
+ "mode": "ai_overview",
+ "query": "which leash length is best for recall training a beagle",
+ "brand": "no-brand-tracked",
+ "cost_cents": 15,
+ "providers": {
+  "ai_overview": {
+   "mentioned": false,
+   "rank": null,
+   "context": "",
+   "surface_present": false,
+   "citations": [],
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": []
+  }
+ }
+}

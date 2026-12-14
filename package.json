@@ -1,32 +1,36 @@
 {
-  "name": "llm-mentions-skills",
-  "version": "1.0.0",
-  "description": "Agent skills for AI brand-visibility tracking via MentionsAPI.com",
-  "homepage": "https://github.com/mentionsapi/llm-mentions-skills",
+  "name": "ai-search-skills",
+  "version": "1.1.0",
+  "description": "Agent skills that each fix one AI search problem, with live AI answers from MentionsAPI.",
+  "homepage": "https://github.com/mentionsapi/ai-search-skills",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mentionsapi/llm-mentions-skills.git"
+    "url": "https://github.com/mentionsapi/ai-search-skills.git"
   },
   "bugs": {
-    "url": "https://github.com/mentionsapi/llm-mentions-skills/issues"
+    "url": "https://github.com/mentionsapi/ai-search-skills/issues"
   },
   "author": "MentionsAPI",
   "license": "MIT-0",
   "keywords": [
-    "mentionsapi",
-    "geo",
-    "generative-engine-optimization",
-    "answer-engine-optimization",
-    "ai-visibility",
-    "brand-monitoring",
     "agent-skills",
-    "mcp",
-    "llm",
-    "chatgpt",
-    "claude",
-    "gemini",
-    "perplexity",
+    "ai-mode",
     "ai-overviews",
-    "cursor"
+    "ai-visibility",
+    "answer-engine-optimization",
+    "brand-monitoring",
+    "chatgpt",
+    "citations",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "cursor",
+    "gemini",
+    "generative-engine-optimization",
+    "geo",
+    "llm",
+    "mcp",
+    "mentionsapi",
+    "perplexity"
   ]
 }

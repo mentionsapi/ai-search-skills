@@ -1,0 +1,45 @@
+{
+ "id": "chk_14cf78c0e5914634b95df14ec0",
+ "mode": "ai_overview",
+ "query": "how do I stop my dog from pulling on the leash",
+ "brand": "-",
+ "providers": {
+  "ai_overview": {
+   "mentioned": true,
+   "rank": 3,
+   "context": "ward and walking beside you earns rewards [Highlight end] ` . Start training in a quiet spot after burning off some pent-up energy, using high-value treats and clear, consistent boundaries.\u2060Best Friends Animal Society \u00a0+2[[1]](https://bestfr",
+   "citations": [
+    {
+     "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462501881136332,imageDocid:8587169240070511547,gpcid:5440640130162240008,headlineOfferDocid:6763264515583044463,catalogid:9954957885062814553,productDocid:3872040517678356911,rds:PC_5440640130162240008%7CPROD_PC_5440640130162240008&q=product&sa=X&ved=2ahUKEwiG_8SCzdKYAxUhdUEAHeXmH6oQxa4PegYIAggZEAU",
+     "title": "PetSafe Easy Walk HarnessGo to product viewer dialog for this item."
+    },
+    {
+     "url": "https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462581269788285,imageDocid:502753905363524899,gpcid:10879595077744962497,headlineOfferDocid:3477979186335726133,catalogid:16562491970879071479,productDocid:18188030432308612823,rds:PC_10879595077744962497%7CPROD_PC_10879595077744962497&q=product&sa=X&ved=2ahUKEwiG_8SCzdKYAxUhdUEAHeXmH6oQxa4PegYIAggZEAY",
+     "title": "Spark Paws No-Pull Dog HarnessGo to product viewer dialog for this item."
+    },
+    {
+     "url": "https://bestfriends.org/pet-care-resources/how-stop-dog-pulling-leash",
+     "title": "Best Friends Animal Society loose-leash guide"
+    },
+    {
+     "url": "https://www.dogstrust.org.uk/dog-advice/training/outdoors/walking-nicely-training",
+     "title": "Loose Lead Walking Training | A Beginner\u2019s Guide | Dogs Trust"
+    },
+    {
+     "url": "https://www.petsafe.com/blog/how-do-you-stop-a-dog-from-pulling-on-the-leash/",
+     "title": "How Do You Stop a Dog from Pulling on the Leash? | PetSafe\u00ae"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=mM-YIoJyko8&vl=en-US&t=79",
+     "title": "How To FIX Leash Pulling in UNDER 10 Minutes!"
+    }
+   ],
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": []
+  }
+ },
+ "created_at": "2026-12-14T09:40:26.705Z",
+ "cost_cents": 15,
+ "cache_hit": false
+}

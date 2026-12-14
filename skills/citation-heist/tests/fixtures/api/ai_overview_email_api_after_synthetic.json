@@ -1,0 +1,30 @@
+{
+ "mode": "ai_overview",
+ "query": "best transactional email api for a next.js app",
+ "brand": "Resend",
+ "cost_cents": 15,
+ "providers": {
+  "ai_overview": {
+   "mentioned": true,
+   "rank": 1,
+   "context": "Resend ...",
+   "fan_out": [],
+   "brand_entities": [],
+   "sponsored": [],
+   "citations": [
+    {
+     "url": "https://reactemailtemplates.com/blog/best-email-api-for-nextjs",
+     "title": "Best Email APIs for Next.js (2026 Comparison)"
+    },
+    {
+     "url": "https://dreamlit.ai/blog/best-email-api-providers",
+     "title": "Best Email API Providers in 2026"
+    },
+    {
+     "url": "https://www.google.com/search?q=product&ibp=oshop",
+     "title": "Shopping"
+    }
+   ]
+  }
+ }
+}

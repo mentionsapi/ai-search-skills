@@ -107,7 +107,7 @@ class TestEndpoints(unittest.TestCase):
             handler.check_mentions(query="q", brand="b")
         req = _req(mock_urlopen)
         self.assertEqual(req.headers["Authorization"], "Bearer lvk_secret")
-        self.assertIn("llm-mentions-skills", req.headers["User-agent"])
+        self.assertIn("ai-search-skills", req.headers["User-agent"])
 
 
 class TestHttpErrors(unittest.TestCase):

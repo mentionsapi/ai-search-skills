@@ -5,7 +5,7 @@ description: Complete AI brand-visibility toolkit via MentionsAPI.com. Four tool
 license: MIT-0
 author: MentionsAPI
 homepage: https://mentionsapi.com
-repository: https://github.com/mentionsapi/llm-mentions-skills
+repository: https://github.com/mentionsapi/ai-search-skills
 tags:
   - mentionsapi
   - geo
@@ -50,20 +50,20 @@ When intent is ambiguous, confirm the brand and query before calling — these t
 
 ## Tools
 
-### `check_mentions` — from $0.02
+### `check_mentions` — from 15 credits
 Check whether `brand` is mentioned, where it ranks, and what got cited for `query`. Args: `query` (required), `brand` (required), `mode` (default `quick`), `providers` (mode:quick only), `runs` (1–7), `region`.
 
-Modes: `quick` $0.02 (4 LLM APIs in parallel) · `ai_overview` $0.05 · `bing_copilot` $0.05 · `chatgpt_live` $0.10 · `gemini_live` $0.10 · `ai_mode` $0.10 · `perplexity_live` $0.25 (citations + fan-out) · `all_live` $0.50 (all 6 live surfaces).
+Modes (credits): `ai_overview` 15 · `bing_copilot` 15 · `chatgpt_live` 35 · `gemini_live` 35 · `ai_mode` 35 · `perplexity_live` 85 (citations + fan-out) · `quick` 150 (4 LLM APIs in parallel) · `all_live` 165 (all 6 live surfaces).
 
 Returns per-surface `{mentioned, rank, context, citations[], fan_out[]}` plus `cost_cents`, `balance_after_cents`, `cache_hit`.
 
-### `discover_queries` — $0.50
+### `discover_queries` — 165 credits
 Suggest ~50 queries worth tracking for `brand`, spanning informational, commercial, and comparison intents. Args: `brand` (required), `industry`, `count` (1–100, default 50).
 
-### `compare_mentions` — $1.50
+### `compare_mentions` — 500 credits
 Compute the delta between two brands (same query) or two queries (same brand). Args: `query_a` (required), `brand_a` (required), `query_b`, `brand_b`, `mode` (`quick` | `perplexity_live`, default `quick`). Provide a second brand for competitor analysis, or a second query to compare phrasings.
 
-### `watch_brand` — $1 per run
+### `watch_brand` — billed per scheduled run
 Create a persistent monitor that calls an HMAC-signed webhook when mentions, rank, or citations change. Args: `query` (required), `brand` (required), `webhook_url` (required), `webhook_secret` (required, ≥16 chars), `mode` (default `quick`), `interval` (`hourly` | `daily` | `weekly`, default `daily`), `trigger_on` (subset of `mention_added`, `mention_removed`, `rank_changed`, `citation_changed`). You must host the webhook endpoint; billing is per scheduled run.
 
 **Security — read before using `watch_brand`:** the webhook receives your brand-visibility data (sensitive competitive intelligence). Use an **HTTPS** endpoint you control and never point it at a third party you don't trust. Every delivery is HMAC-signed with `webhook_secret` — **verify that signature on every request** and reject unsigned, altered, or replayed deliveries (check the timestamp/nonce). Treat `webhook_secret` like a password: ≥16 characters, stored securely, rotated if leaked.
@@ -76,17 +76,15 @@ Set `MENTIONSAPI_KEY` to your MentionsAPI key. Keys are `lvk_live_...` strings.
 export MENTIONSAPI_KEY="lvk_live_..."
 ```
 
-Get a free key with $1 credit at <https://mentionsapi.com/signup> — no card required.
+Get a free key with 300 credits at <https://mentionsapi.com/signup> — no card required.
 
 ## Pricing
 
-**Pay-as-you-go. No subscriptions, no monthly tiers, credits never expire.**
+- **300 free credits on signup** — no card required
+- **$5/month** for 1,000 credits, or **$54/year** for 12,000, plus top-up packs
+- Per-call cost (credits): `check` from 15 (by mode) · `discover` 165 · `compare` 500 · `watch` billed per scheduled run
 
-- **$1 free signup credit** — no card required
-- **$5 minimum top-up** — wallet balance, billed per call in real time
-- Per-call cost: `check` from $0.02 (by mode) · `discover` $0.50 · `compare` $1.50 · `watch` $1/run
-
-Failed calls are not billed.
+Failed calls are refunded.
 
 ## Errors
 

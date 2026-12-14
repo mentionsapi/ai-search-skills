@@ -1,0 +1,91 @@
+{
+ "id": "chk_daf2db9780b44decb1a0b9f1b5",
+ "mode": "chatgpt_live",
+ "query": "best transactional email api for a next.js app",
+ "brand": "Resend",
+ "providers": {
+  "chatgpt": {
+   "mentioned": true,
+   "rank": 3,
+   "context": "For a **Next.js app, I'd recommend [Resend](https://resend.com) as the default choice**, with [Postmark](https://postmarkapp.com) as the strongest alternative if",
+   "citations": [
+    {
+     "url": "https://resend.com/",
+     "title": "Resend"
+    },
+    {
+     "url": "https://postmarkapp.com/",
+     "title": "Postmark"
+    },
+    {
+     "url": "https://email-sdk.dev/blog/email-api-pricing",
+     "title": "Cheapest Transactional Email API Pricing (2026)"
+    },
+    {
+     "url": "https://dreamlit.ai/blog/best-email-api-providers",
+     "title": "Best Email API Providers in 2026: 8 APIs Compared"
+    },
+    {
+     "url": "https://rankjury.com/compare/best-transactional-email-services/",
+     "title": "Best Transactional Email Services (2026): 5 APIs Compared"
+    }
+   ],
+   "retrieved": [
+    {
+     "url": "https://reactemailtemplates.com/blog/best-email-api-for-nextjs",
+     "domain": "reactemailtemplates.com",
+     "cited": false,
+     "title": "Best Email APIs for Next.js (2026 Comparison)"
+    },
+    {
+     "url": "https://dreamlit.ai/blog/best-email-api-providers",
+     "domain": "dreamlit.ai",
+     "cited": true,
+     "title": "Best Email API Providers in 2026: 8 APIs Compared"
+    },
+    {
+     "url": "https://chargezen.com/blog/best-transactional-email-apis-for-developers",
+     "domain": "chargezen.com",
+     "cited": false,
+     "title": "Best Transactional Email APIs for Developers (2026)"
+    },
+    {
+     "url": "https://email-sdk.dev/blog/email-api-pricing",
+     "domain": "email-sdk.dev",
+     "cited": true,
+     "title": "Cheapest Transactional Email API Pricing (2026) - Email SDK"
+    }
+   ],
+   "fan_out": [
+    "best transactional email APIs for Next.js Resend Postmark Amazon SES 2026 comparison pricing Next.js SDK"
+   ],
+   "brand_entities": [
+    {
+     "name": "Resend",
+     "category": "software"
+    },
+    {
+     "name": "Postmark",
+     "category": "software"
+    },
+    {
+     "name": "Amazon SES",
+     "category": "software"
+    },
+    {
+     "name": "Mailgun",
+     "category": "software"
+    },
+    {
+     "name": "SendGrid",
+     "category": "software"
+    }
+   ],
+   "sponsored": [],
+   "model": "gpt-6"
+  }
+ },
+ "created_at": "2026-12-14T09:39:23.781Z",
+ "cost_cents": 35,
+ "cache_hit": false
+}

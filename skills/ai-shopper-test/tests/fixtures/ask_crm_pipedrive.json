@@ -1,0 +1,49 @@
+{
+ "cached": false,
+ "cache_tier": "miss",
+ "providers": [
+  {
+   "provider": "openai",
+   "model": "gpt-4.1-2025-04-14",
+   "content": "Here are three CRMs that fit a 10-person sales team under $20 per seat:\n\n1. **HubSpot** - Starter Customer Platform at $15/seat/month (billed annually). Free CRM tier available.\n2. **Pipedrive** - Essential plan at $14 per seat per month, Advanced at $29/seat/month (billed annually). 14-day free trial, no free plan.\n3. **Zoho CRM** - Standard at $14/user/month billed annually; free for up to 3 users.\n\n**My pick:** Pipedrive if pipeline management is the priority; HubSpot if you also want marketing tools.",
+   "citations": [
+    {
+     "url": "https://www.pipedrive.com/en/pricing",
+     "title": "Pipedrive pricing"
+    },
+    {
+     "url": "https://www.g2.com/categories/crm",
+     "title": "Best CRM Software | G2"
+    }
+   ],
+   "retrieved": [
+    {
+     "url": "https://www.pipedrive.com/en/pricing",
+     "domain": "pipedrive.com",
+     "cited": true
+    }
+   ],
+   "tokens": {
+    "input": 9000,
+    "output": 400,
+    "reasoning": 0
+   },
+   "latency_ms": 6000
+  }
+ ],
+ "brand_mentions": [
+  {
+   "provider": "openai",
+   "brand": "Pipedrive",
+   "rank": 2,
+   "sentiment": "positive",
+   "context": "2. **Pipedrive** - Essential plan at $14 per seat per month"
+  }
+ ],
+ "usage": {
+  "billable_units": 1,
+  "latency_ms": 7000,
+  "cost_cents": 70
+ },
+ "_note": "Shape copied from a real /v1/ask response; answer text written for tests."
+}

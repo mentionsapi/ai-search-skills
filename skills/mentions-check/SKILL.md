@@ -5,7 +5,7 @@ description: Check whether a brand is mentioned, ranked, and cited across AI sea
 license: MIT-0
 author: MentionsAPI
 homepage: https://mentionsapi.com
-repository: https://github.com/mentionsapi/llm-mentions-skills
+repository: https://github.com/mentionsapi/ai-search-skills
 tags:
   - mentionsapi
   - geo
@@ -44,11 +44,11 @@ Focused AI brand-visibility skill. Use only when the user **explicitly asks** wh
 - The user is discussing GEO/AI search abstractly without a specific brand + query to measure
 - The user has not signaled they want a visibility check
 
-Each call costs credits (from $0.02). When the intent is ambiguous, confirm the brand and query with the user before calling.
+Each call costs credits (from 15). When the intent is ambiguous, confirm the brand and query with the user before calling.
 
 ## Tools
 
-### `check_mentions` — from $0.02 per call
+### `check_mentions` — from 15 credits per call
 
 Ask one question against one or more AI surfaces and see whether `brand` is mentioned, where it ranks, and what got cited.
 
@@ -57,11 +57,11 @@ Arguments:
 - `query` *(required)* — the natural-language question to test, e.g. `"best CRM for startups"`
 - `brand` *(required)* — the brand name to look for, e.g. `"HubSpot"`
 - `mode` — which surface(s) to hit (default `quick`):
-  - `quick` ($0.02) — all 4 LLM APIs in parallel (ChatGPT, Claude, Gemini, Perplexity)
-  - `ai_overview` ($0.05) · `bing_copilot` ($0.05)
-  - `chatgpt_live` ($0.10) · `gemini_live` ($0.10) · `ai_mode` ($0.10)
-  - `perplexity_live` ($0.25) — live Perplexity UI scrape with citations + fan-out
-  - `all_live` ($0.50) — all 6 live UI surfaces in one call
+  - `quick` (150 credits) — all 4 LLM APIs in parallel (ChatGPT, Claude, Gemini, Perplexity)
+  - `ai_overview` (15) · `bing_copilot` (15)
+  - `chatgpt_live` (35) · `gemini_live` (35) · `ai_mode` (35)
+  - `perplexity_live` (85) — live Perplexity answers with citations + fan-out
+  - `all_live` (165) — all 6 live surfaces in one call
 - `providers` — subset of `["chatgpt","claude","gemini","perplexity"]` (only applies to `mode:quick`)
 - `runs` — integer 1–7, repeat the query N times to measure volatility (multiplies cost)
 - `region` — locale hint, e.g. `"us"`, `"gb"`
@@ -88,11 +88,11 @@ Example response (`mode:quick`):
 
 ## Authentication
 
-Set `MENTIONSAPI_KEY` to your MentionsAPI key (format `lvk_live_...`). Free key with $1 credit at <https://mentionsapi.com/signup> — no card.
+Set `MENTIONSAPI_KEY` to your MentionsAPI key (format `lvk_live_...`). Free key with 300 credits at <https://mentionsapi.com/signup> — no card.
 
 ## Pricing
 
-**Pay-as-you-go. No subscriptions, no monthly tiers, credits never expire.** $1 free signup credit, $5 minimum top-up. Per-call cost is set by `mode` (see the table above). Failed calls are not billed.
+300 free credits on signup, no card. Then $5/month for 1,000 credits, or $54/year for 12,000, with top-up packs. Per-call cost is set by `mode` (see the list above). Failed calls are refunded.
 
 ## Errors
 

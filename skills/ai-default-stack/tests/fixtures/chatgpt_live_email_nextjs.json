@@ -1,0 +1,81 @@
+{
+ "mode": "chatgpt_live",
+ "query": "best transactional email api for a next.js app",
+ "brand": "Resend",
+ "providers": {
+  "chatgpt": {
+   "mentioned": true,
+   "rank": 3,
+   "context": "For a **Next.js app, I'd recommend [Resend](https://resend.com) as the default choice**, with [Postmark](https://postmarkapp.com) as the strongest alternative if",
+   "citations": [
+    {
+     "url": "https://resend.com/",
+     "title": "Resend"
+    },
+    {
+     "url": "https://postmarkapp.com/",
+     "title": "Postmark"
+    },
+    {
+     "url": "https://dreamlit.ai/blog/best-email-api-providers",
+     "title": "Best Email API Providers in 2026: 8 APIs Compared"
+    },
+    {
+     "url": "https://resend.com/docs/send-with-nextjs",
+     "title": "Resend Next.js documentation"
+    }
+   ],
+   "retrieved": [
+    {
+     "url": "https://reactemailtemplates.com/blog/best-email-api-for-nextjs",
+     "domain": "reactemailtemplates.com",
+     "cited": false,
+     "title": "Best Email APIs for Next.js (2026 Comparison)"
+    },
+    {
+     "url": "https://dreamlit.ai/blog/best-email-api-providers",
+     "domain": "dreamlit.ai",
+     "cited": true,
+     "title": "Best Email API Providers in 2026: 8 APIs Compared"
+    },
+    {
+     "url": "https://smtpfa.st/blog/best-email-api-for-nextjs",
+     "domain": "smtpfa.st",
+     "cited": false,
+     "title": "Best Email APIs for Next.js in 2027: 7 Providers Compared - SMTPfast"
+    }
+   ],
+   "fan_out": [
+    "best transactional email APIs for Next.js Resend Postmark Amazon SES 2026 comparison pricing Next.js SDK"
+   ],
+   "brand_entities": [
+    {
+     "name": "Resend",
+     "category": "software"
+    },
+    {
+     "name": "Postmark",
+     "category": "software"
+    },
+    {
+     "name": "Amazon SES",
+     "category": "software"
+    },
+    {
+     "name": "Mailgun",
+     "category": "software"
+    },
+    {
+     "name": "SendGrid",
+     "category": "software"
+    }
+   ],
+   "sponsored": [],
+   "model": "gpt-6"
+  }
+ },
+ "created_at": "2026-12-14T09:39:23.781Z",
+ "duration_ms": 16679,
+ "cost_cents": 35,
+ "cache_hit": false
+}

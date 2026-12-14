@@ -1,0 +1,62 @@
+{
+ "skill": "ai-shopper-test",
+ "brand": "Pipedrive",
+ "site": "https://www.pipedrive.com",
+ "checks": {
+  "price_in_html": {
+   "status": "pass"
+  },
+  "comparison_pages": {
+   "status": "warn"
+  },
+  "robots_ai": {
+   "status": "pass"
+  },
+  "audience": {
+   "status": "pass"
+  },
+  "price_schema": {
+   "status": "warn"
+  },
+  "free_plan": {
+   "status": "pass"
+  }
+ },
+ "pricing": {
+  "prices": [
+   {
+    "amount": 14,
+    "currency": "USD",
+    "seat": true,
+    "period": "month"
+   },
+   {
+    "amount": 24,
+    "currency": "USD",
+    "seat": true,
+    "period": "month"
+   },
+   {
+    "amount": 39,
+    "currency": "USD",
+    "seat": true,
+    "period": "month"
+   },
+   {
+    "amount": 49,
+    "currency": "USD",
+    "seat": true,
+    "period": "month"
+   },
+   {
+    "amount": 59,
+    "currency": "USD",
+    "seat": true,
+    "period": "month"
+   }
+  ],
+  "free_plan_wording": [
+   "14-day free trial"
+  ]
+ }
+}
