@@ -10,14 +10,14 @@ Pure Python standard library. No dependencies. MIT-0 licensed.
 
 ```bash
 # Claude Code, Cursor, Cline, etc. — open `skills` CLI, installs straight from this repo
-npx skills add nikhonit/llm-mentions-skills --all
-# or pick one: npx skills add nikhonit/llm-mentions-skills --skill mentions-full
+npx skills add mentionsapi/llm-mentions-skills --all
+# or pick one: npx skills add mentionsapi/llm-mentions-skills --skill mentions-full
 
 # OpenClaw / ClawHub — published to the ClawHub registry
 npx clawhub@latest install mentions-full   # also: mentions-check, mentions-discover
 
 # Hermes Agent — direct from this GitHub repo
-hermes skills install nikhonit/llm-mentions-skills/skills/mentions-full
+hermes skills install mentionsapi/llm-mentions-skills/skills/mentions-full
 ```
 
 ## Skills in this repo

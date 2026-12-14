@@ -18,7 +18,7 @@ Pull requests welcome for:
 ## Local development
 
 ```bash
-git clone https://github.com/nikhonit/llm-mentions-skills.git
+git clone https://github.com/mentionsapi/llm-mentions-skills.git
 cd llm-mentions-skills/skills/mentions-full
 MENTIONSAPI_KEY=lvk_live_... python3 -m unittest discover tests
 ```

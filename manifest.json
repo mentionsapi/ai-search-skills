@@ -4,7 +4,7 @@
   "description": "Agent skills for AI brand-visibility tracking via MentionsAPI.com",
   "author": "MentionsAPI",
   "homepage": "https://mentionsapi.com",
-  "repository": "https://github.com/nikhonit/llm-mentions-skills",
+  "repository": "https://github.com/mentionsapi/llm-mentions-skills",
   "license": "MIT-0",
   "skills": [
     {

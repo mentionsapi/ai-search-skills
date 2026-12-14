@@ -2,13 +2,13 @@
   "name": "llm-mentions-skills",
   "version": "1.0.0",
   "description": "Agent skills for AI brand-visibility tracking via MentionsAPI.com",
-  "homepage": "https://github.com/nikhonit/llm-mentions-skills",
+  "homepage": "https://github.com/mentionsapi/llm-mentions-skills",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nikhonit/llm-mentions-skills.git"
+    "url": "https://github.com/mentionsapi/llm-mentions-skills.git"
   },
   "bugs": {
-    "url": "https://github.com/nikhonit/llm-mentions-skills/issues"
+    "url": "https://github.com/mentionsapi/llm-mentions-skills/issues"
   },
   "author": "MentionsAPI",
   "license": "MIT-0",

@@ -5,7 +5,7 @@ description: Complete AI brand-visibility toolkit via MentionsAPI.com. Four tool
 license: MIT-0
 author: MentionsAPI
 homepage: https://mentionsapi.com
-repository: https://github.com/nikhonit/llm-mentions-skills
+repository: https://github.com/mentionsapi/llm-mentions-skills
 tags:
   - mentionsapi
   - geo

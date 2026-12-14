@@ -5,7 +5,7 @@ description: Check whether a brand is mentioned, ranked, and cited across AI sea
 license: MIT-0
 author: MentionsAPI
 homepage: https://mentionsapi.com
-repository: https://github.com/nikhonit/llm-mentions-skills
+repository: https://github.com/mentionsapi/llm-mentions-skills
 tags:
   - mentionsapi
   - geo
