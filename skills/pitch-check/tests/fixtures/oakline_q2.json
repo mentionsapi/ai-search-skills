@@ -1,0 +1,150 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_bb2a03849ac898941088",
+  "id": "chk_297b3c23111dd94c58598c5e0f",
+  "mode": "all_live",
+  "query": "roofing company in Tulsa that handles insurance claims",
+  "brand": "Oakline Exteriors",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 3,
+      "context": "Oakline Exteriors is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Summit Ridge Roofing",
+          "domain": "summitridgeroofing.example"
+        },
+        {
+          "name": "Fernhill Roofing",
+          "domain": "fernhillroofing.example"
+        },
+        {
+          "name": "Oakline Exteriors"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 63268,
+  "cost_cents": 165,
+  "balance_after_cents": 2367,
+  "cost_credits": 165,
+  "balance_credits": 2367
+}

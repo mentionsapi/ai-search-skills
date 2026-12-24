@@ -45,6 +45,14 @@ class TestInputValidation(unittest.TestCase):
                 handler.compare_mentions(query_a="", brand_a="b")["error"], "invalid_argument"
             )
 
+    @patch("handler.urllib.request.urlopen")
+    def test_compare_needs_a_second_brand_or_query(self, mock_urlopen):
+        with patch.dict(os.environ, {"MENTIONSAPI_KEY": "lvk_test"}):
+            result = handler.compare_mentions(query_a="best CRM", brand_a="HubSpot")
+        self.assertEqual(result["error"], "invalid_argument")
+        self.assertIn("brand_b", result["detail"])
+        mock_urlopen.assert_not_called()
+
     def test_watch_requires_long_secret(self):
         with patch.dict(os.environ, {"MENTIONSAPI_KEY": "lvk_test"}):
             result = handler.watch_brand(
@@ -82,7 +90,24 @@ class TestEndpoints(unittest.TestCase):
         body = _sent_body(mock_urlopen)
         self.assertEqual(body["brand_a"], "HubSpot")
         self.assertEqual(body["brand_b"], "Salesforce")
-        self.assertNotIn("query_b", body)
+        # The API needs both sides: two brands are compared on the same query.
+        self.assertEqual(body["query_a"], "best CRM")
+        self.assertEqual(body["query_b"], "best CRM")
+        self.assertNotIn("mode", body)
+
+    @patch("handler.urllib.request.urlopen")
+    def test_compare_two_queries_keeps_one_brand(self, mock_urlopen):
+        mock_urlopen.return_value = _mock_response(b"{}")
+        with patch.dict(os.environ, {"MENTIONSAPI_KEY": "lvk_test"}):
+            handler.compare_mentions(
+                query_a="best CRM", brand_a="HubSpot", query_b="best CRM for startups", mode="quick"
+            )
+        body = _sent_body(mock_urlopen)
+        self.assertEqual(body["query_a"], "best CRM")
+        self.assertEqual(body["query_b"], "best CRM for startups")
+        self.assertEqual(body["brand_a"], "HubSpot")
+        self.assertEqual(body["brand_b"], "HubSpot")
+        self.assertNotIn("mode", body)
 
     @patch("handler.urllib.request.urlopen")
     def test_watch_posts_to_v1_watch(self, mock_urlopen):

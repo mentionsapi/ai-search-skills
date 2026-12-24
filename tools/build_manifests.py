@@ -6,10 +6,11 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = "https://github.com/mentionsapi/ai-search-skills"
-VERSION = "1.1.0"
-# Problem skills first (the order the README uses), then the API toolkit skills.
+VERSION = "1.2.0"
+# The order the README uses: problem skills, then the agency skills, then the API toolkit skills.
 ORDER = ["citation-sniper", "citation-heist", "ai-default-stack", "ai-shopper-test", "open-lanes",
          "ai-leaderboard", "ai-poisoning-detector", "what-ai-says-about-me",
+         "ai-visibility-report", "client-roster-check", "pitch-check",
          "mentions-full", "mentions-check", "mentions-discover"]
 OWNER = {"name": "MentionsAPI", "url": "https://github.com/mentionsapi"}
 

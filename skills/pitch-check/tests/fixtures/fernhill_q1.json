@@ -1,0 +1,189 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_80cfe9d2cc011c431f35",
+  "id": "chk_7daa0e7e7e482ea2cbac2d2338",
+  "mode": "all_live",
+  "query": "who is the best roofer for storm damage repair in Tulsa",
+  "brand": "Fernhill Roofing",
+  "providers": {
+    "chatgpt": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "title": "Storm damage repair | Summit Ridge Roofing"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "domain": "summitridgeroofing.example",
+          "title": "Storm damage repair | Summit Ridge Roofing",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Summit Ridge Roofing",
+          "domain": "summitridgeroofing.example"
+        },
+        {
+          "name": "Oakline Exteriors"
+        },
+        {
+          "name": "Redbud Roofing Co"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 4,
+      "context": "Fernhill Roofing is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        },
+        {
+          "url": "https://neighborboard.example/tulsa/roofers-thread",
+          "title": "Which roofer did you use after the hail?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        },
+        {
+          "url": "https://neighborboard.example/tulsa/roofers-thread",
+          "domain": "neighborboard.example",
+          "title": "Which roofer did you use after the hail?",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "title": "Storm damage repair | Summit Ridge Roofing"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "domain": "summitridgeroofing.example",
+          "title": "Storm damage repair | Summit Ridge Roofing",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "title": "Storm damage repair | Summit Ridge Roofing"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "domain": "summitridgeroofing.example",
+          "title": "Storm damage repair | Summit Ridge Roofing",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 63310,
+  "cost_cents": 165,
+  "balance_after_cents": 835,
+  "cost_credits": 165,
+  "balance_credits": 835
+}

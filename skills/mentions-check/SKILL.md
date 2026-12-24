@@ -59,9 +59,9 @@ Arguments:
 - `mode` — which surface(s) to hit (default `quick`):
   - `quick` (150 credits) — all 4 LLM APIs in parallel (ChatGPT, Claude, Gemini, Perplexity)
   - `ai_overview` (15) · `bing_copilot` (15)
-  - `chatgpt_live` (35) · `gemini_live` (35) · `ai_mode` (35)
+  - `chatgpt_live` (35) · `gemini_live` (35) · `ai_mode` (35) · `grok_live` (35)
   - `perplexity_live` (85) — live Perplexity answers with citations + fan-out
-  - `all_live` (165) — all 6 live surfaces in one call
+  - `all_live` (165) — six live surfaces in one call (Grok is its own mode)
 - `providers` — subset of `["chatgpt","claude","gemini","perplexity"]` (only applies to `mode:quick`)
 - `runs` — integer 1–7, repeat the query N times to measure volatility (multiplies cost)
 - `region` — locale hint, e.g. `"us"`, `"gb"`
@@ -80,9 +80,8 @@ Example response (`mode:quick`):
     "gemini":     { "mentioned": false, "rank": null, "context": "",    "citations": [], "fan_out": [] },
     "perplexity": { "mentioned": true,  "rank": 3,    "context": "...", "citations": [{ "url": "https://...", "title": "..." }], "fan_out": [] }
   },
-  "cost_cents": 2,
-  "balance_after_cents": 98,
-  "cache_hit": false
+  "cost_credits": 150,
+  "balance_credits": 150
 }
 ```
 

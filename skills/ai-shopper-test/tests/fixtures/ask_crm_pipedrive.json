@@ -1,6 +1,4 @@
 {
- "cached": false,
- "cache_tier": "miss",
  "providers": [
   {
    "provider": "openai",

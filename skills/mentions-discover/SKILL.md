@@ -66,8 +66,8 @@ Example response:
     { "query": "Linear vs Jira",                              "intent": "comparison" },
     { "query": "what is Linear used for",                     "intent": "informational" }
   ],
-  "cost_cents": 50,
-  "balance_after_cents": 50
+  "cost_credits": 165,
+  "balance_credits": 135
 }
 ```
 

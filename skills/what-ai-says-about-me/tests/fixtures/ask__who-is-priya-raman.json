@@ -1,8 +1,6 @@
 {
   "request_id": "test-who-is-priya",
   "id": "test-who-is-priya",
-  "cached": false,
-  "cache_tier": "miss",
   "providers": [
     {
       "provider": "openai",

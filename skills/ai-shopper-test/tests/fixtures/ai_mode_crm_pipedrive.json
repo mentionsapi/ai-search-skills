@@ -37,6 +37,5 @@
  "created_at": "2026-12-14T09:39:23.490Z",
  "duration_ms": 16640,
  "cost_cents": 35,
- "cache_hit": false,
  "_note": "Real ai_mode response; brand switched to Pipedrive (not mentioned) for tests."
 }

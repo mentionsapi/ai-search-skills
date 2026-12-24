@@ -25,6 +25,7 @@ SHIPPABLE_MODES = (
     "ai_overview",
     "ai_mode",
     "bing_copilot",
+    "grok_live",
     "all_live",
 )
 

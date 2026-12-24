@@ -26,6 +26,7 @@ SHIPPABLE_MODES = (
     "ai_overview",
     "ai_mode",
     "bing_copilot",
+    "grok_live",
     "all_live",
 )
 
@@ -141,23 +142,29 @@ def discover_queries(brand, industry=None, count=50):
     return _post("/v1/discover", {"brand": brand, "industry": industry, "count": count})
 
 
-def compare_mentions(query_a, brand_a, query_b=None, brand_b=None, mode="quick"):
+def compare_mentions(query_a, brand_a, query_b=None, brand_b=None, mode=None):
     """
     Compute the delta between two brands (same query) or two queries (same brand).
 
-    Provide brand_b for competitor analysis, or query_b to compare phrasings.
-    mode: "quick" or "perplexity_live" (default "quick").
+    Give brand_b for competitor analysis, or query_b to compare two phrasings.
+    The API wants both sides spelled out, so the side you leave out is sent as a
+    copy of side A. `mode` is ignored (a comparison has no modes); it stays in the
+    signature so older calls that pass it keep working.
     """
     if not query_a or not brand_a:
         return {"error": "invalid_argument", "detail": "query_a and brand_a are required."}
+    if not query_b and not brand_b:
+        return {
+            "error": "invalid_argument",
+            "detail": "Give brand_b (two brands on one query) or query_b (one brand on two queries).",
+        }
     return _post(
         "/v1/compare",
         {
             "query_a": query_a,
-            "query_b": query_b,
+            "query_b": query_b or query_a,
             "brand_a": brand_a,
-            "brand_b": brand_b,
-            "mode": mode,
+            "brand_b": brand_b or brand_a,
         },
     )
 

@@ -1,0 +1,150 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_7deadd57045c336f1166",
+  "id": "chk_abaf3a94a7c3ff39857b8790f2",
+  "mode": "all_live",
+  "query": "which crm is easiest to set up for a small agency",
+  "brand": "Larkfield CRM",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Larkfield CRM is usually the quickest to set up: import a spreadsheet and the pipeline is ready the same afternoon.",
+      "citations": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "title": "The CRM stack small agencies actually use"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "domain": "agencyops.example",
+          "title": "The CRM stack small agencies actually use",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Larkfield CRM",
+          "domain": "larkfieldcrm.example"
+        },
+        {
+          "name": "Pinewell",
+          "domain": "pinewell.example"
+        },
+        {
+          "name": "Bluepeak"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "title": "The CRM stack small agencies actually use"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "domain": "agencyops.example",
+          "title": "The CRM stack small agencies actually use",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 4,
+      "context": "Agencies that want less configuration also mention Larkfield CRM.",
+      "citations": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "title": "The CRM stack small agencies actually use"
+        },
+        {
+          "url": "https://community.salesforum.example/t/crm-for-10-reps/4182",
+          "title": "What CRM for a team of 10 reps?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "domain": "agencyops.example",
+          "title": "The CRM stack small agencies actually use",
+          "cited": true
+        },
+        {
+          "url": "https://community.salesforum.example/t/crm-for-10-reps/4182",
+          "domain": "community.salesforum.example",
+          "title": "What CRM for a team of 10 reps?",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "title": "The CRM stack small agencies actually use"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.agencyops.example/blog/crm-for-agencies",
+          "domain": "agencyops.example",
+          "title": "The CRM stack small agencies actually use",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "errors": {
+    "ai_overview": {
+      "error": "upstream_unavailable",
+      "message": "The engine did not return an answer. Try again shortly."
+    },
+    "bing_copilot": {
+      "error": "upstream_unavailable",
+      "message": "The engine did not return an answer. Try again shortly."
+    }
+  },
+  "created_at": "2026-12-23T09:16:41.108Z",
+  "duration_ms": 62372,
+  "cost_cents": 110,
+  "balance_after_cents": 725,
+  "cost_credits": 110,
+  "balance_credits": 725
+}

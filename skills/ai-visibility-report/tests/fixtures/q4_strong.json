@@ -1,0 +1,211 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_443da099e6190cfd3037",
+  "id": "chk_baa55a85059719cf0f93394199",
+  "mode": "all_live",
+  "query": "affordable crm with email automation for startups",
+  "brand": "Larkfield CRM",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 3,
+      "context": "Larkfield CRM includes email sequences on its lowest tier, which keeps it affordable for a startup.",
+      "citations": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "title": "CRM email automation: a founder's guide"
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "domain": "startupstack.example",
+          "title": "CRM email automation: a founder's guide",
+          "cited": true
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Harborline CRM",
+          "domain": "harborlinecrm.example"
+        },
+        {
+          "name": "Pinewell",
+          "domain": "pinewell.example"
+        },
+        {
+          "name": "Larkfield CRM",
+          "domain": "larkfieldcrm.example"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Larkfield CRM offers built-in email automation without an add-on fee.",
+      "citations": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "title": "CRM email automation: a founder's guide"
+        },
+        {
+          "url": "https://larkfieldcrm.example/features/pipeline",
+          "title": "Pipeline management | Larkfield CRM"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "domain": "startupstack.example",
+          "title": "CRM email automation: a founder's guide",
+          "cited": true
+        },
+        {
+          "url": "https://larkfieldcrm.example/features/pipeline",
+          "domain": "larkfieldcrm.example",
+          "title": "Pipeline management | Larkfield CRM",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 5,
+      "context": "Larkfield CRM is a budget pick with basic automation.",
+      "citations": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "title": "CRM email automation: a founder's guide"
+        },
+        {
+          "url": "https://www.larkfieldcrm.example/pricing",
+          "title": "Pricing | Larkfield CRM"
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "domain": "startupstack.example",
+          "title": "CRM email automation: a founder's guide",
+          "cited": true
+        },
+        {
+          "url": "https://www.larkfieldcrm.example/pricing",
+          "domain": "larkfieldcrm.example",
+          "title": "Pricing | Larkfield CRM",
+          "cited": true
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "title": "CRM email automation: a founder's guide"
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "title": "Harborline CRM for real estate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "domain": "startupstack.example",
+          "title": "CRM email automation: a founder's guide",
+          "cited": true
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "domain": "harborlinecrm.example",
+          "title": "Harborline CRM for real estate",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": true,
+      "rank": 4,
+      "context": "Also consider Larkfield CRM if you need sequences but not a full marketing suite.",
+      "citations": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "title": "CRM email automation: a founder's guide"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "domain": "startupstack.example",
+          "title": "CRM email automation: a founder's guide",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Larkfield CRM and Pinewell both include email automation on entry plans.",
+      "citations": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "title": "CRM email automation: a founder's guide"
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://startupstack.example/guides/crm-email-automation",
+          "domain": "startupstack.example",
+          "title": "CRM email automation: a founder's guide",
+          "cited": true
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:21:30.920Z",
+  "duration_ms": 63058,
+  "cost_cents": 165,
+  "balance_after_cents": 395,
+  "cost_credits": 165,
+  "balance_credits": 395
+}

@@ -53,15 +53,15 @@ When intent is ambiguous, confirm the brand and query before calling — these t
 ### `check_mentions` — from 15 credits
 Check whether `brand` is mentioned, where it ranks, and what got cited for `query`. Args: `query` (required), `brand` (required), `mode` (default `quick`), `providers` (mode:quick only), `runs` (1–7), `region`.
 
-Modes (credits): `ai_overview` 15 · `bing_copilot` 15 · `chatgpt_live` 35 · `gemini_live` 35 · `ai_mode` 35 · `perplexity_live` 85 (citations + fan-out) · `quick` 150 (4 LLM APIs in parallel) · `all_live` 165 (all 6 live surfaces).
+Modes (credits): `ai_overview` 15 · `bing_copilot` 15 · `chatgpt_live` 35 · `gemini_live` 35 · `ai_mode` 35 · `grok_live` 35 · `perplexity_live` 85 (citations + fan-out) · `quick` 150 (4 LLM APIs in parallel) · `all_live` 165 (six live surfaces in one call; Grok is its own mode).
 
-Returns per-surface `{mentioned, rank, context, citations[], fan_out[]}` plus `cost_cents`, `balance_after_cents`, `cache_hit`.
+Returns per-surface `{mentioned, rank, context, citations[], fan_out[]}` plus `cost_credits` (what the call cost) and `balance_credits` (what is left).
 
 ### `discover_queries` — 165 credits
 Suggest ~50 queries worth tracking for `brand`, spanning informational, commercial, and comparison intents. Args: `brand` (required), `industry`, `count` (1–100, default 50).
 
 ### `compare_mentions` — 500 credits
-Compute the delta between two brands (same query) or two queries (same brand). Args: `query_a` (required), `brand_a` (required), `query_b`, `brand_b`, `mode` (`quick` | `perplexity_live`, default `quick`). Provide a second brand for competitor analysis, or a second query to compare phrasings.
+Compute the delta between two brands (same query) or two queries (same brand). Args: `query_a` (required), `brand_a` (required), and one of `brand_b` (a competitor, same query) or `query_b` (a second phrasing, same brand). A flat 500 credits; a comparison has no `mode`.
 
 ### `watch_brand` — billed per scheduled run
 Create a persistent monitor that calls an HMAC-signed webhook when mentions, rank, or citations change. Args: `query` (required), `brand` (required), `webhook_url` (required), `webhook_secret` (required, ≥16 chars), `mode` (default `quick`), `interval` (`hourly` | `daily` | `weekly`, default `daily`), `trigger_on` (subset of `mention_added`, `mention_removed`, `rank_changed`, `citation_changed`). You must host the webhook endpoint; billing is per scheduled run.

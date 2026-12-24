@@ -1,0 +1,187 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_de72bb67050ee019740e",
+  "id": "chk_0f5820bd6df7d95177e05a0838",
+  "mode": "all_live",
+  "query": "accountant for contractors in Bristol",
+  "brand": "Marlow & Finch Accounting",
+  "providers": {
+    "chatgpt": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "title": "Accountants in Bristol for contractors"
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "title": "Ledgerly for contractors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "domain": "smallbizledger.example",
+          "title": "Accountants in Bristol for contractors",
+          "cited": true
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "domain": "ledgerly.example",
+          "title": "Ledgerly for contractors",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Ledgerly"
+        },
+        {
+          "name": "Harbourside Accounts"
+        },
+        {
+          "name": "Tallybrook"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "title": "Accountants in Bristol for contractors"
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "title": "Ledgerly for contractors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "domain": "smallbizledger.example",
+          "title": "Accountants in Bristol for contractors",
+          "cited": true
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "domain": "ledgerly.example",
+          "title": "Ledgerly for contractors",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "title": "Accountants in Bristol for contractors"
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "title": "Ledgerly for contractors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "domain": "smallbizledger.example",
+          "title": "Accountants in Bristol for contractors",
+          "cited": true
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "domain": "ledgerly.example",
+          "title": "Ledgerly for contractors",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "surface_present": false,
+      "citations": [],
+      "retrieved": [],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "title": "Accountants in Bristol for contractors"
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "title": "Ledgerly for contractors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "domain": "smallbizledger.example",
+          "title": "Accountants in Bristol for contractors",
+          "cited": true
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "domain": "ledgerly.example",
+          "title": "Ledgerly for contractors",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "title": "Accountants in Bristol for contractors"
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "title": "Ledgerly for contractors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://smallbizledger.example/accountants-bristol-contractors",
+          "domain": "smallbizledger.example",
+          "title": "Accountants in Bristol for contractors",
+          "cited": true
+        },
+        {
+          "url": "https://ledgerly.example/contractors",
+          "domain": "ledgerly.example",
+          "title": "Ledgerly for contractors",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 62554,
+  "cost_cents": 165,
+  "balance_after_cents": 202,
+  "cost_credits": 165,
+  "balance_credits": 202
+}

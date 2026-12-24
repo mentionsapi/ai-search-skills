@@ -1,6 +1,6 @@
 # ai-search-skills
 
-**Agent skills that each fix one AI search problem.** Every skill does real work for free on your machine: it crawls your site, reads your docs, parses your pages or maps a market. Then, if you want, it shows what ChatGPT, Gemini, Perplexity and Google's AI answers actually say, using [MentionsAPI](https://mentionsapi.com/?utm_source=github&utm_medium=skill&utm_campaign=ai-search-skills&utm_content=readme).
+**Agent skills that each fix one AI search problem.** Most do real work for free on your machine: they crawl your site, read your docs, parse your pages or map a market. Then, if you want, they show what ChatGPT, Gemini, Perplexity and Google's AI answers actually say, using [MentionsAPI](https://mentionsapi.com/?utm_source=github&utm_medium=skill&utm_campaign=ai-search-skills&utm_content=readme). Three are built for agencies: the client report, the roster check and the pitch page.
 
 Works in Claude Code, Claude.ai, Cursor, Codex and any agent that reads `SKILL.md`. Python standard library only, so nothing to install. MIT-0 licensed.
 
@@ -19,6 +19,20 @@ Works in Claude Code, Claude.ai, Cursor, Codex and any agent that reads `SKILL.m
 | [`google-spam-checker`](https://github.com/mentionsapi/google-spam-checker) | Is my site at risk from Google's spam and core updates? | Crawls the site and writes a prioritized fix report | Checks whether Google's AI answers cite you for your own questions (250). Lives in its own repo. |
 
 Every default live run fits in the **300 free credits** new MentionsAPI accounts get, with no card. Each script has `--dry-run` to show the exact cost first, and `--max-credits` to cap spending.
+
+### Agency skills
+
+For agencies and consultants. Here the live check is the product: each skill asks real buyer questions on six live AI engines (ChatGPT, Gemini, Perplexity, Google AI Overview, Google AI Mode, Microsoft Copilot) and writes files you can hand to a client. The client-facing files (`.html`, `.md`, `.csv`) are white-label: your agency's name on them, no tool name or link.
+
+| Skill | The question it answers | Preview (the default run) | Full run (credits) |
+|---|---|---|---|
+| [`ai-visibility-report`](skills/ai-visibility-report) | Where does my client show up when buyers ask AI, and what changed since last month? | Question 1, as the real white-label report (165) | 165 per question: 5 questions = 825, 10 = 1,650. A competitor adds 165 per question, Grok 35 |
+| [`client-roster-check`](skills/client-roster-check) | Monday morning: which clients do I call first? | Row 1 of your roster, with its verdict (165) | 165 per row: 20 clients = 3,300 |
+| [`pitch-check`](skills/pitch-check) | How does this prospect stand in AI answers next to its competitors? | Question 1 for the prospect, as the real one-page pitch (165) | 165 per question per brand: 3 questions and 2 competitors = 1,485 |
+
+The preview is one check, so it fits in the 300 free credits, and it writes the real files for that one question, client or prospect. **A full agency run needs a paid plan**: $5 a month for 1,000 credits or $54 a year for 12,000, with top-up packs of 1,000 credits at $4 (Monthly) or $3 (Annual). Free accounts can't buy top-ups. `--dry-run` prints the exact cost and the plan that covers it before anything is spent, and `--full` is always explicit.
+
+The roster file stays on your machine. A check sends one question, one brand name and a country code.
 
 ### API toolkit skills
 
@@ -39,7 +53,7 @@ For agents that should call MentionsAPI directly:
 /plugin install citation-sniper@ai-search-skills
 ```
 
-Or install every skill at once with `/plugin install ai-search-skills@ai-search-skills`.
+Any skill name from the tables works, for example `/plugin install ai-visibility-report@ai-search-skills`. Or install every skill at once with `/plugin install ai-search-skills@ai-search-skills`.
 
 **Cursor, Codex, Claude Code, Cline and other agents** (via the open `skills` CLI)
 
@@ -56,7 +70,7 @@ Download a skill's zip from [`dist/`](dist), for example [`citation-sniper.zip`]
 
 Copy a folder from `skills/` into your agent's skills directory, for example `~/.claude/skills/citation-sniper`.
 
-Then ask in plain words, for example: *"Which questions can we win in Google's AI Overviews? Our site is example.com."*
+Then ask in plain words, for example: *"Which questions can we win in Google's AI Overviews? Our site is example.com."* Or, for an agency skill: *"Build the AI visibility report for our client, Acme CRM."*
 
 ## How each skill works
 
@@ -64,6 +78,8 @@ Then ask in plain words, for example: *"Which questions can we win in Google's A
 2. **The agent adds its own read**, clearly labelled as its opinion and not a measurement.
 3. **It offers one live check**, naming your real questions and the credit cost. If you say no, it drops it.
 4. **With a key, it measures.** The scripts call MentionsAPI and write the findings next to the free report.
+
+The agency skills run the other way round. There is no free local part to start from, because the measurement is the deliverable. `--dry-run` shows the cost, the default run is a one-check preview that writes the real output, and `--full` runs the whole report, roster or pitch. Results are saved as they arrive, so an interrupted run carries on where it stopped and a re-run doesn't spend again.
 
 No key yet? The script stops with exit code 2 and prints the signup link. Nothing is spent.
 
@@ -76,8 +92,9 @@ Set the key as an environment variable. Don't paste it into a chat. The skills a
 ## Pricing
 
 - **300 free credits** on signup, no card.
-- **$5/month** for 1,000 credits, or **$54/year** for 12,000, plus top-up packs.
-- Credits per live call: Google AI Overview 15, Bing Copilot 15, ChatGPT 35, Gemini 35, Google AI Mode 35, Perplexity 85, all six live engines 165. A full ChatGPT answer through the model API: about 80; four engines at once: 250.
+- **$5/month** for 1,000 credits, or **$54/year** for 12,000, plus top-up packs of 1,000 credits ($4 on Monthly, $3 on Annual). Top-ups need a paid plan.
+- Credits per live call: Google AI Overview 15, Bing Copilot 15, ChatGPT 35, Gemini 35, Google AI Mode 35, Grok 35, Perplexity 85, all six live engines 165. A full ChatGPT answer through the model API: about 80; four engines at once: 250.
+- Full agency runs are priced per check (165 credits) and need a paid plan: a 5-question report is 825 credits, a 3-question pitch against 2 competitors 1,485, a 20-client roster 3,300.
 - Surfaces that fail to answer are refunded.
 
 Full details: [mentionsapi.com/pricing](https://mentionsapi.com/pricing?utm_source=github&utm_medium=skill&utm_campaign=ai-search-skills&utm_content=readme).
@@ -87,12 +104,13 @@ Full details: [mentionsapi.com/pricing](https://mentionsapi.com/pricing?utm_sour
 ```
 skills/<name>/          SKILL.md, scripts/, references/, tests/
 shared/                 mentionsapi_client.py, the one API client (copied into each skill's scripts/)
-tools/sync_client.py    copies the shared client into every skill
+                        agency_kit.py, report building for the agency skills (copied into theirs)
+tools/sync_client.py    copies the shared modules into the skills that use them
 tools/run_tests.py      runs every skill's offline tests
 tools/build_dist.py     builds dist/<skill>.zip for Claude.ai
 ```
 
-Each skill folder is self-contained, so it works when installed on its own. Don't edit `scripts/_mentionsapi.py` in a skill; edit `shared/mentionsapi_client.py` and run `python3 tools/sync_client.py`.
+Each skill folder is self-contained, so it works when installed on its own. Don't edit `scripts/_mentionsapi.py` or `scripts/_agency.py` in a skill; edit the file in `shared/` and run `python3 tools/sync_client.py`.
 
 ## Contributing
 

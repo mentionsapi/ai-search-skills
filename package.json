@@ -1,6 +1,6 @@
 {
   "name": "ai-search-skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Agent skills that each fix one AI search problem, with live AI answers from MentionsAPI.",
   "homepage": "https://github.com/mentionsapi/ai-search-skills",
   "repository": {

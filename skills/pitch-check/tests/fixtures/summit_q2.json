@@ -1,0 +1,170 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_52abbf9d35b3aa21498a",
+  "id": "chk_de9d3d57bb1840bd33fad3af13",
+  "mode": "all_live",
+  "query": "roofing company in Tulsa that handles insurance claims",
+  "brand": "Summit Ridge Roofing",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Summit Ridge Roofing is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Summit Ridge Roofing",
+          "domain": "summitridgeroofing.example"
+        },
+        {
+          "name": "Fernhill Roofing",
+          "domain": "fernhillroofing.example"
+        },
+        {
+          "name": "Oakline Exteriors"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Summit Ridge Roofing is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Summit Ridge Roofing is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "title": "Storm damage repair | Summit Ridge Roofing"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "domain": "summitridgeroofing.example",
+          "title": "Storm damage repair | Summit Ridge Roofing",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Summit Ridge Roofing is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Summit Ridge Roofing is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "title": "Roofers that work with insurance claims in Oklahoma"
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "title": "Storm damage repair | Summit Ridge Roofing"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://okinsurancehelp.example/roof-claims-contractors",
+          "domain": "okinsurancehelp.example",
+          "title": "Roofers that work with insurance claims in Oklahoma",
+          "cited": true
+        },
+        {
+          "url": "https://www.summitridgeroofing.example/storm-damage",
+          "domain": "summitridgeroofing.example",
+          "title": "Storm damage repair | Summit Ridge Roofing",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 63268,
+  "cost_cents": 165,
+  "balance_after_cents": 2835,
+  "cost_credits": 165,
+  "balance_credits": 2835
+}

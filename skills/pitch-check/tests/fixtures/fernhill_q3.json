@@ -1,0 +1,176 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_c2d95d22f12986cb20bf",
+  "id": "chk_65ea5451a06faacdc6cd9fec8d",
+  "mode": "all_live",
+  "query": "how much does a new roof cost in Tulsa and who should I call",
+  "brand": "Fernhill Roofing",
+  "providers": {
+    "chatgpt": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "title": "What a new roof costs in Tulsa (2026)"
+        },
+        {
+          "url": "https://oaklineexteriors.example/roof-replacement-cost",
+          "title": "Roof replacement cost | Oakline Exteriors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "domain": "roofcostcalculator.example",
+          "title": "What a new roof costs in Tulsa (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://oaklineexteriors.example/roof-replacement-cost",
+          "domain": "oaklineexteriors.example",
+          "title": "Roof replacement cost | Oakline Exteriors",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Oakline Exteriors"
+        },
+        {
+          "name": "Summit Ridge Roofing",
+          "domain": "summitridgeroofing.example"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "title": "What a new roof costs in Tulsa (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "domain": "roofcostcalculator.example",
+          "title": "What a new roof costs in Tulsa (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "title": "What a new roof costs in Tulsa (2026)"
+        },
+        {
+          "url": "https://oaklineexteriors.example/roof-replacement-cost",
+          "title": "Roof replacement cost | Oakline Exteriors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "domain": "roofcostcalculator.example",
+          "title": "What a new roof costs in Tulsa (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://oaklineexteriors.example/roof-replacement-cost",
+          "domain": "oaklineexteriors.example",
+          "title": "Roof replacement cost | Oakline Exteriors",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "title": "What a new roof costs in Tulsa (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "domain": "roofcostcalculator.example",
+          "title": "What a new roof costs in Tulsa (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "title": "What a new roof costs in Tulsa (2026)"
+        },
+        {
+          "url": "https://oaklineexteriors.example/roof-replacement-cost",
+          "title": "Roof replacement cost | Oakline Exteriors"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "domain": "roofcostcalculator.example",
+          "title": "What a new roof costs in Tulsa (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://oaklineexteriors.example/roof-replacement-cost",
+          "domain": "oaklineexteriors.example",
+          "title": "Roof replacement cost | Oakline Exteriors",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "title": "What a new roof costs in Tulsa (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://roofcostcalculator.example/tulsa",
+          "domain": "roofcostcalculator.example",
+          "title": "What a new roof costs in Tulsa (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 63520,
+  "cost_cents": 165,
+  "balance_after_cents": 505,
+  "cost_credits": 165,
+  "balance_credits": 505
+}

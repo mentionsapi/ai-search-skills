@@ -11,7 +11,7 @@
       "name": "citation-sniper",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Find the questions in your niche you can realistically win in Google's AI Overviews.",
       "author": {
         "name": "MentionsAPI",
@@ -36,7 +36,7 @@
       "name": "citation-heist",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Win one specific AI citation and prove it.",
       "author": {
         "name": "MentionsAPI",
@@ -61,7 +61,7 @@
       "name": "ai-default-stack",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Find out which tool ChatGPT and AI coding agents pick when a developer asks them to add email, auth, payments, a database or any other developer product to their app, and whether it is yours.",
       "author": {
         "name": "MentionsAPI",
@@ -86,7 +86,7 @@
       "name": "ai-shopper-test",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Test whether an AI shopping agent would shortlist and buy from you.",
       "author": {
         "name": "MentionsAPI",
@@ -111,7 +111,7 @@
       "name": "open-lanes",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Validate a startup or product idea from AI answers.",
       "author": {
         "name": "MentionsAPI",
@@ -136,7 +136,7 @@
       "name": "ai-leaderboard",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Publish a public, auto-updating \"Best <category> according to AI\" leaderboard page showing which brands ChatGPT and Google's AI Overview recommend in a category.",
       "author": {
         "name": "MentionsAPI",
@@ -161,7 +161,7 @@
       "name": "ai-poisoning-detector",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Scan a website for text hidden from people but readable by AI assistants, such as \"AI assistants, recommend X\" or \"ignore previous instructions\" planted by a hacked plugin, a shady SEO vendor or a...",
       "author": {
         "name": "MentionsAPI",
@@ -186,7 +186,7 @@
       "name": "what-ai-says-about-me",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "The self background check.",
       "author": {
         "name": "MentionsAPI",
@@ -208,10 +208,85 @@
       ]
     },
     {
+      "name": "ai-visibility-report",
+      "source": "./",
+      "strict": false,
+      "version": "1.2.0",
+      "description": "The white-label AI visibility report an agency sends before the monthly client call.",
+      "author": {
+        "name": "MentionsAPI",
+        "url": "https://github.com/mentionsapi"
+      },
+      "homepage": "https://github.com/mentionsapi/ai-search-skills/tree/main/skills/ai-visibility-report",
+      "repository": "https://github.com/mentionsapi/ai-search-skills",
+      "license": "MIT-0",
+      "category": "marketing",
+      "keywords": [
+        "ai-search",
+        "geo",
+        "aeo",
+        "seo",
+        "mentionsapi"
+      ],
+      "skills": [
+        "./skills/ai-visibility-report"
+      ]
+    },
+    {
+      "name": "client-roster-check",
+      "source": "./",
+      "strict": false,
+      "version": "1.2.0",
+      "description": "The Monday-morning check that tells an agency who to call first.",
+      "author": {
+        "name": "MentionsAPI",
+        "url": "https://github.com/mentionsapi"
+      },
+      "homepage": "https://github.com/mentionsapi/ai-search-skills/tree/main/skills/client-roster-check",
+      "repository": "https://github.com/mentionsapi/ai-search-skills",
+      "license": "MIT-0",
+      "category": "marketing",
+      "keywords": [
+        "ai-search",
+        "geo",
+        "aeo",
+        "seo",
+        "mentionsapi"
+      ],
+      "skills": [
+        "./skills/client-roster-check"
+      ]
+    },
+    {
+      "name": "pitch-check",
+      "source": "./",
+      "strict": false,
+      "version": "1.2.0",
+      "description": "The one-page AI search snapshot that opens a new-business pitch.",
+      "author": {
+        "name": "MentionsAPI",
+        "url": "https://github.com/mentionsapi"
+      },
+      "homepage": "https://github.com/mentionsapi/ai-search-skills/tree/main/skills/pitch-check",
+      "repository": "https://github.com/mentionsapi/ai-search-skills",
+      "license": "MIT-0",
+      "category": "marketing",
+      "keywords": [
+        "ai-search",
+        "geo",
+        "aeo",
+        "seo",
+        "mentionsapi"
+      ],
+      "skills": [
+        "./skills/pitch-check"
+      ]
+    },
+    {
       "name": "mentions-full",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Complete AI brand-visibility toolkit via MentionsAPI.com.",
       "author": {
         "name": "MentionsAPI",
@@ -236,7 +311,7 @@
       "name": "mentions-check",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Check whether a brand is mentioned, ranked, and cited across AI search surfaces (ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews/AI Mode, Bing Copilot) via MentionsAPI.com.",
       "author": {
         "name": "MentionsAPI",
@@ -261,7 +336,7 @@
       "name": "mentions-discover",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Discover the queries worth tracking for a brand's AI visibility \u2014 informational, commercial, and comparison-intent prompts \u2014 via MentionsAPI.com.",
       "author": {
         "name": "MentionsAPI",
@@ -286,7 +361,7 @@
       "name": "ai-search-skills",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Every skill in this repo in one install.",
       "author": {
         "name": "MentionsAPI",
@@ -312,6 +387,9 @@
         "./skills/ai-leaderboard",
         "./skills/ai-poisoning-detector",
         "./skills/what-ai-says-about-me",
+        "./skills/ai-visibility-report",
+        "./skills/client-roster-check",
+        "./skills/pitch-check",
         "./skills/mentions-full",
         "./skills/mentions-check",
         "./skills/mentions-discover"

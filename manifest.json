@@ -1,6 +1,6 @@
 {
   "name": "ai-search-skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Agent skills that each fix one AI search problem, with live AI answers from MentionsAPI.",
   "author": "MentionsAPI",
   "homepage": "https://mentionsapi.com",
@@ -46,6 +46,21 @@
       "name": "what-ai-says-about-me",
       "path": "skills/what-ai-says-about-me",
       "description": "The self background check. Shows what ChatGPT, Claude, Gemini, Perplexity and Google's AI Overview tell a recruiter, investor or client who asks about you, whether it's right, and whether you're being mixed up with someone who shares your name. Runs only on yourself or someone who asked you to. The free part reads your own site, GitHub and the facts you state, then writes facts.json, the questions people ask about you, and an audit of your own pages (inconsistent titles, missing about page or Person schema, name-collision risk). Optionally asks the engines through MentionsAPI and compares each answer with your facts, with a fix list limited to pages you control. Use when asked what does ChatGPT say about me, what does AI know about me, AI got my bio wrong, personal brand AI, am I confused with someone else in ChatGPT, or check my reputation in AI."
+    },
+    {
+      "name": "ai-visibility-report",
+      "path": "skills/ai-visibility-report",
+      "description": "The white-label AI visibility report an agency sends before the monthly client call. Shows where a brand turns up when buyers ask ChatGPT, Gemini, Perplexity, Google AI Overview, Google AI Mode and Microsoft Copilot - question by question, with the position it is named in, the other brands named, the pages the answers cite, what changed since the last report and where to act. Writes report.html (print-ready, your agency name on it), report.md, report.json and report.csv. Uses MentionsAPI. The default run is a one-question preview (165 credits, fits the 300 free credits of a new account); the full report is 165 credits per question (5 questions = 825, 10 = 1,650) and needs a paid plan, from $5 a month. --dry-run shows the cost before anything is spent. Use when asked for an AI visibility report, a client report on AI search, a monthly AI search or GEO report, a white-label AI report, or where a client shows up in ChatGPT, Gemini, Perplexity, Copilot and Google's AI answers."
+    },
+    {
+      "name": "client-roster-check",
+      "path": "skills/client-roster-check",
+      "description": "The Monday-morning check that tells an agency who to call first. Checks each client on your roster on ChatGPT, Gemini, Perplexity, Google AI Overview, Google AI Mode and Microsoft Copilot and gives each a verdict (Strong, Holding, Slipping or Invisible) with best position, engines gained or lost since the last run and other brands named. A Call first list has the Invisible, the Slipping and anyone who lost two or more engines. Writes roster.html, roster.md, roster.json, roster.csv and history.json. The roster file stays on your machine; a check sends one question, one brand name and a country code. Uses MentionsAPI. The default run is a one-client preview (165 credits, fits a new account's 300 free credits); a full run is 165 credits per row (20 clients = 3,300) and needs a paid plan. --dry-run shows the cost first. Use when asked which clients are losing AI visibility, to check all my clients in ChatGPT and Google's AI answers, for a weekly client roster check, or who to call first."
+    },
+    {
+      "name": "pitch-check",
+      "path": "skills/pitch-check",
+      "description": "The one-page AI search snapshot that opens a new-business pitch. Shows where a prospect stands when buyers ask ChatGPT, Gemini, Perplexity, Google AI Overview, Google AI Mode and Microsoft Copilot, next to the competitors you name - the gap as a headline (Acme Roofing is named in 4 of 18 AI answers; Globex Roofing in 13), the head-to-head by engine, the questions where the prospect is missing and who is named there, and the pages those answers cite. Writes a white-label pitch.html (one page, print-ready), pitch.md and pitch.json. Uses MentionsAPI. The default run is a one-check preview (question 1, prospect only, 165 credits, fits a new account's 300 free credits); the full pitch is 165 credits per question per brand (3 questions and 2 competitors = 1,485) and needs a paid plan. --dry-run shows the cost first. Use when asked for a pitch, a prospect teardown, a sales one-pager on AI search, or how a prospect compares with its competitors in ChatGPT and Google's AI answers."
     },
     {
       "name": "mentions-full",

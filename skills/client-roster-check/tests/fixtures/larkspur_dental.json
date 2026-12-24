@@ -1,0 +1,206 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_76b68f020886c3f7a6ae",
+  "id": "chk_cca6fc65f5462e54c378d6b6aa",
+  "mode": "all_live",
+  "query": "best dentist for nervous patients in Leeds",
+  "brand": "Larkspur Dental",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "title": "Dentists in Leeds for nervous patients"
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "title": "Sedation dentistry | Larkspur Dental"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "domain": "leedssmiles.example",
+          "title": "Dentists in Leeds for nervous patients",
+          "cited": true
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "domain": "larkspurdental.example",
+          "title": "Sedation dentistry | Larkspur Dental",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Larkspur Dental",
+          "domain": "larkspurdental.example"
+        },
+        {
+          "name": "Calder Street Dental"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "title": "Dentists in Leeds for nervous patients"
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "title": "Sedation dentistry | Larkspur Dental"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "domain": "leedssmiles.example",
+          "title": "Dentists in Leeds for nervous patients",
+          "cited": true
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "domain": "larkspurdental.example",
+          "title": "Sedation dentistry | Larkspur Dental",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "title": "Dentists in Leeds for nervous patients"
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "title": "Sedation dentistry | Larkspur Dental"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "domain": "leedssmiles.example",
+          "title": "Dentists in Leeds for nervous patients",
+          "cited": true
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "domain": "larkspurdental.example",
+          "title": "Sedation dentistry | Larkspur Dental",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": true,
+      "rank": 3,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "title": "Dentists in Leeds for nervous patients"
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "title": "Sedation dentistry | Larkspur Dental"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "domain": "leedssmiles.example",
+          "title": "Dentists in Leeds for nervous patients",
+          "cited": true
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "domain": "larkspurdental.example",
+          "title": "Sedation dentistry | Larkspur Dental",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "title": "Dentists in Leeds for nervous patients"
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "title": "Sedation dentistry | Larkspur Dental"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "domain": "leedssmiles.example",
+          "title": "Dentists in Leeds for nervous patients",
+          "cited": true
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "domain": "larkspurdental.example",
+          "title": "Sedation dentistry | Larkspur Dental",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "title": "Dentists in Leeds for nervous patients"
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "title": "Sedation dentistry | Larkspur Dental"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.leedssmiles.example/guides/nervous-patients",
+          "domain": "leedssmiles.example",
+          "title": "Dentists in Leeds for nervous patients",
+          "cited": true
+        },
+        {
+          "url": "https://larkspurdental.example/sedation",
+          "domain": "larkspurdental.example",
+          "title": "Sedation dentistry | Larkspur Dental",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 62764,
+  "cost_cents": 165,
+  "balance_after_cents": 835,
+  "cost_credits": 165,
+  "balance_credits": 835
+}

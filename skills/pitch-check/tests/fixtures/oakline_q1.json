@@ -1,0 +1,145 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_1d215887c947b26713e8",
+  "id": "chk_b87ef489577ee1b9aeea4d5fe9",
+  "mode": "all_live",
+  "query": "who is the best roofer for storm damage repair in Tulsa",
+  "brand": "Oakline Exteriors",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Oakline Exteriors is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Summit Ridge Roofing",
+          "domain": "summitridgeroofing.example"
+        },
+        {
+          "name": "Oakline Exteriors"
+        },
+        {
+          "name": "Redbud Roofing Co"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Oakline Exteriors is one of the roofers the answer recommends.",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        },
+        {
+          "url": "https://neighborboard.example/tulsa/roofers-thread",
+          "title": "Which roofer did you use after the hail?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        },
+        {
+          "url": "https://neighborboard.example/tulsa/roofers-thread",
+          "domain": "neighborboard.example",
+          "title": "Which roofer did you use after the hail?",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "title": "Best roofers in Tulsa for storm damage"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://tulsahomeguide.example/best-roofers-storm-damage",
+          "domain": "tulsahomeguide.example",
+          "title": "Best roofers in Tulsa for storm damage",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "errors": {
+    "bing_copilot": {
+      "error": "upstream_unavailable",
+      "message": "The engine did not return an answer. Try again shortly."
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 62925,
+  "cost_cents": 137,
+  "balance_after_cents": 2532,
+  "cost_credits": 137,
+  "balance_credits": 2532
+}

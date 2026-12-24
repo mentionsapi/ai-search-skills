@@ -1,0 +1,211 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_1accb8369854d3c8e2ed",
+  "id": "chk_2f1f7b5813e2d19ac5797a05c0",
+  "mode": "all_live",
+  "query": "best crm for a ten person sales team",
+  "brand": "Pinewell",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Pinewell is the most common recommendation for a team of ten.",
+      "citations": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Pinewell",
+          "domain": "pinewell.example"
+        },
+        {
+          "name": "Larkfield CRM",
+          "domain": "larkfieldcrm.example"
+        },
+        {
+          "name": "Harborline CRM",
+          "domain": "harborlinecrm.example"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Pinewell is a strong all-rounder.",
+      "citations": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Pinewell leads most comparisons for small teams.",
+      "citations": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Pinewell is another frequently recommended option.",
+      "citations": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Pinewell: the default pick for small sales teams.",
+      "citations": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Pinewell is often listed first.",
+      "citations": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:30:00.000Z",
+  "duration_ms": 62512,
+  "cost_cents": 165,
+  "balance_after_cents": 3000,
+  "cost_credits": 165,
+  "balance_credits": 3000
+}

@@ -1,0 +1,131 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_4719e0610da72f544bf2",
+  "id": "chk_3ae71c0dea9457dea4dca51685",
+  "mode": "all_live",
+  "query": "same day flower delivery in Harrogate",
+  "brand": "Juniper & Vine Florist",
+  "providers": {
+    "chatgpt": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "title": "Same-day flower delivery in Harrogate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "domain": "bloomdirectory.example",
+          "title": "Same-day flower delivery in Harrogate",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Petal & Stem"
+        },
+        {
+          "name": "Bloom Direct"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "title": "Same-day flower delivery in Harrogate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "domain": "bloomdirectory.example",
+          "title": "Same-day flower delivery in Harrogate",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 4,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "title": "Same-day flower delivery in Harrogate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "domain": "bloomdirectory.example",
+          "title": "Same-day flower delivery in Harrogate",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "title": "Same-day flower delivery in Harrogate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "domain": "bloomdirectory.example",
+          "title": "Same-day flower delivery in Harrogate",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "title": "Same-day flower delivery in Harrogate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://bloomdirectory.example/same-day-harrogate",
+          "domain": "bloomdirectory.example",
+          "title": "Same-day flower delivery in Harrogate",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "errors": {
+    "bing_copilot": {
+      "error": "upstream_unavailable",
+      "message": "The engine did not return an answer. Try again shortly."
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 62295,
+  "cost_cents": 137,
+  "balance_after_cents": 367,
+  "cost_credits": 137,
+  "balance_credits": 367
+}

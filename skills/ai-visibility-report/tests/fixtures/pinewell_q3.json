@@ -1,0 +1,165 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_407878af13cf8f9d3dd6",
+  "id": "chk_fb87c1a6de7a91227311bce80c",
+  "mode": "all_live",
+  "query": "crm with built in invoicing for freelancers",
+  "brand": "Pinewell",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Pinewell has invoicing built in.",
+      "citations": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "title": "7 CRMs with invoicing built in"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "domain": "freelancefinance.example",
+          "title": "7 CRMs with invoicing built in",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Pinewell",
+          "domain": "pinewell.example"
+        },
+        {
+          "name": "Corvane"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Pinewell includes invoices and payment links.",
+      "citations": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "title": "7 CRMs with invoicing built in"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "domain": "freelancefinance.example",
+          "title": "7 CRMs with invoicing built in",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "title": "7 CRMs with invoicing built in"
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "domain": "freelancefinance.example",
+          "title": "7 CRMs with invoicing built in",
+          "cited": true
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "surface_present": false,
+      "citations": [],
+      "retrieved": [],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Pinewell: invoicing on every plan.",
+      "citations": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "title": "7 CRMs with invoicing built in"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "domain": "freelancefinance.example",
+          "title": "7 CRMs with invoicing built in",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Pinewell combines CRM and invoicing.",
+      "citations": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "title": "7 CRMs with invoicing built in"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://freelancefinance.example/crm-with-invoicing",
+          "domain": "freelancefinance.example",
+          "title": "7 CRMs with invoicing built in",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:32:00.000Z",
+  "duration_ms": 62806,
+  "cost_cents": 165,
+  "balance_after_cents": 2670,
+  "cost_credits": 165,
+  "balance_credits": 2670
+}

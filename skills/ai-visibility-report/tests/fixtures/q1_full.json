@@ -1,0 +1,230 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_8427bd0fac021916cc55",
+  "id": "chk_b948779c77481694bd62a5352e",
+  "mode": "all_live",
+  "query": "best crm for a ten person sales team",
+  "brand": "Larkfield CRM",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "For a ten-person team the usual shortlist is Pinewell and Larkfield CRM. Larkfield CRM is praised for a pipeline view that new reps pick up in a day.",
+      "citations": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        },
+        {
+          "url": "https://community.salesforum.example/t/crm-for-10-reps/4182",
+          "title": "What CRM for a team of 10 reps?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://community.salesforum.example/t/crm-for-10-reps/4182",
+          "domain": "community.salesforum.example",
+          "title": "What CRM for a team of 10 reps?",
+          "cited": true
+        }
+      ],
+      "fan_out": [
+        "best crm small sales team 2026",
+        "crm for 10 users pricing comparison"
+      ],
+      "brand_entities": [
+        {
+          "name": "Pinewell",
+          "domain": "pinewell.example"
+        },
+        {
+          "name": "Larkfield CRM",
+          "domain": "larkfieldcrm.example"
+        },
+        {
+          "name": "Harborline CRM",
+          "domain": "harborlinecrm.example"
+        },
+        {
+          "name": "Corvane"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 3,
+      "context": "Other options worth a look include Larkfield CRM, which keeps per-seat pricing flat as the team grows.",
+      "citations": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Larkfield CRM is a popular choice for small sales teams because of its simple pipeline and flat pricing.",
+      "citations": [
+        {
+          "url": "https://larkfieldcrm.example/features/pipeline",
+          "title": "Pipeline management | Larkfield CRM"
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://larkfieldcrm.example/features/pipeline",
+          "domain": "larkfieldcrm.example",
+          "title": "Pipeline management | Larkfield CRM",
+          "cited": true
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Larkfield CRM: built for teams of 5 to 20, with shared pipelines and email tracking.",
+      "citations": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        },
+        {
+          "url": "https://www.larkfieldcrm.example/pricing",
+          "title": "Pricing | Larkfield CRM"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        },
+        {
+          "url": "https://www.larkfieldcrm.example/pricing",
+          "domain": "larkfieldcrm.example",
+          "title": "Pricing | Larkfield CRM",
+          "cited": true
+        }
+      ],
+      "fan_out": [
+        "crm for small sales teams",
+        "pinewell vs larkfield crm"
+      ]
+    },
+    "bing_copilot": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "title": "Pinewell vs Harborline: which CRM wins?"
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "title": "Pinewell CRM for small teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://crmcompare.example/reviews/pinewell-vs-harborline",
+          "domain": "crmcompare.example",
+          "title": "Pinewell vs Harborline: which CRM wins?",
+          "cited": true
+        },
+        {
+          "url": "https://pinewell.example/crm-for-small-teams",
+          "domain": "pinewell.example",
+          "title": "Pinewell CRM for small teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 62512,
+  "cost_cents": 165,
+  "balance_after_cents": 835,
+  "cost_credits": 165,
+  "balance_credits": 835
+}

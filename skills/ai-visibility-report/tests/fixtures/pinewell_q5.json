@@ -1,0 +1,190 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_7375d2ac46deb94ef037",
+  "id": "chk_cca015ea6f36ef99600795da41",
+  "mode": "all_live",
+  "query": "what crm do real estate teams use for follow ups",
+  "brand": "Pinewell",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 3,
+      "context": "Pinewell is a general CRM some realtors use.",
+      "citations": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "title": "Best CRM for real estate teams"
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "title": "Harborline CRM for real estate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "domain": "realtytech.example",
+          "title": "Best CRM for real estate teams",
+          "cited": true
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "domain": "harborlinecrm.example",
+          "title": "Harborline CRM for real estate",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Harborline CRM",
+          "domain": "harborlinecrm.example"
+        },
+        {
+          "name": "Keystone Realty Suite"
+        },
+        {
+          "name": "Pinewell",
+          "domain": "pinewell.example"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Pinewell is also used by real estate teams.",
+      "citations": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "title": "Best CRM for real estate teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "domain": "realtytech.example",
+          "title": "Best CRM for real estate teams",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "title": "Best CRM for real estate teams"
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "title": "Harborline CRM for real estate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "domain": "realtytech.example",
+          "title": "Best CRM for real estate teams",
+          "cited": true
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "domain": "harborlinecrm.example",
+          "title": "Harborline CRM for real estate",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "title": "Best CRM for real estate teams"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "domain": "realtytech.example",
+          "title": "Best CRM for real estate teams",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "title": "Best CRM for real estate teams"
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "title": "Harborline CRM for real estate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "domain": "realtytech.example",
+          "title": "Best CRM for real estate teams",
+          "cited": true
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "domain": "harborlinecrm.example",
+          "title": "Harborline CRM for real estate",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "title": "Best CRM for real estate teams"
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "title": "Harborline CRM for real estate"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://realtytech.example/best-crm-real-estate",
+          "domain": "realtytech.example",
+          "title": "Best CRM for real estate teams",
+          "cited": true
+        },
+        {
+          "url": "https://harborlinecrm.example/real-estate",
+          "domain": "harborlinecrm.example",
+          "title": "Harborline CRM for real estate",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:34:00.000Z",
+  "duration_ms": 63016,
+  "cost_cents": 165,
+  "balance_after_cents": 2340,
+  "cost_credits": 165,
+  "balance_credits": 2340
+}

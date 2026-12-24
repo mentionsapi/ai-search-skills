@@ -1,0 +1,208 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_317d58e60bdf374ab47f",
+  "id": "chk_fea3313d48c2b3d2c9f8eb6b1d",
+  "mode": "all_live",
+  "query": "emergency plumber open on sundays in Austin",
+  "brand": "Copperline Plumbing",
+  "providers": {
+    "chatgpt": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "title": "Emergency plumbers in Austin open Sundays"
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "title": "Rapid Rooter Austin"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "domain": "austinhomepros.example",
+          "title": "Emergency plumbers in Austin open Sundays",
+          "cited": true
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "domain": "rapidrooter.example",
+          "title": "Rapid Rooter Austin",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": [
+        {
+          "name": "Rapid Rooter"
+        },
+        {
+          "name": "Copperline Plumbing"
+        },
+        {
+          "name": "Lone Star Drain Co"
+        }
+      ]
+    },
+    "gemini": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "title": "Emergency plumbers in Austin open Sundays"
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "title": "Rapid Rooter Austin"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "domain": "austinhomepros.example",
+          "title": "Emergency plumbers in Austin open Sundays",
+          "cited": true
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "domain": "rapidrooter.example",
+          "title": "Rapid Rooter Austin",
+          "cited": true
+        }
+      ],
+      "fan_out": [],
+      "brand_entities": []
+    },
+    "perplexity": {
+      "mentioned": true,
+      "rank": 3,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "title": "Emergency plumbers in Austin open Sundays"
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "title": "Rapid Rooter Austin"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "domain": "austinhomepros.example",
+          "title": "Emergency plumbers in Austin open Sundays",
+          "cited": true
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "domain": "rapidrooter.example",
+          "title": "Rapid Rooter Austin",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_overview": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "title": "Emergency plumbers in Austin open Sundays"
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "title": "Rapid Rooter Austin"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "domain": "austinhomepros.example",
+          "title": "Emergency plumbers in Austin open Sundays",
+          "cited": true
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "domain": "rapidrooter.example",
+          "title": "Rapid Rooter Austin",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "ai_mode": {
+      "mentioned": true,
+      "rank": 1,
+      "context": "Recommended in the answer for this question.",
+      "citations": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "title": "Emergency plumbers in Austin open Sundays"
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "title": "Rapid Rooter Austin"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "domain": "austinhomepros.example",
+          "title": "Emergency plumbers in Austin open Sundays",
+          "cited": true
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "domain": "rapidrooter.example",
+          "title": "Rapid Rooter Austin",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    },
+    "bing_copilot": {
+      "mentioned": false,
+      "rank": null,
+      "context": "",
+      "citations": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "title": "Emergency plumbers in Austin open Sundays"
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "title": "Rapid Rooter Austin"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://austinhomepros.example/emergency-plumbers",
+          "domain": "austinhomepros.example",
+          "title": "Emergency plumbers in Austin open Sundays",
+          "cited": true
+        },
+        {
+          "url": "https://www.rapidrooter.example/austin",
+          "domain": "rapidrooter.example",
+          "title": "Rapid Rooter Austin",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:14:07.512Z",
+  "duration_ms": 62806,
+  "cost_cents": 165,
+  "balance_after_cents": 670,
+  "cost_credits": 165,
+  "balance_credits": 670
+}

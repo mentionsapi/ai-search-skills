@@ -1,0 +1,46 @@
+{
+  "_note": "Constructed for tests in the documented /v1/check response shape. Every brand, page and answer in it is fictional.",
+  "request_id": "req_b23286943a6e0e3f39f3",
+  "id": "chk_9e0c0d326a4fc2a007a40fbb47",
+  "mode": "grok_live",
+  "query": "best crm for a ten person sales team",
+  "brand": "Larkfield CRM",
+  "providers": {
+    "grok": {
+      "mentioned": true,
+      "rank": 2,
+      "context": "Larkfield CRM gets mentioned a lot by founders running small sales teams.",
+      "citations": [
+        {
+          "url": "https://community.salesforum.example/t/crm-for-10-reps/4182",
+          "title": "What CRM for a team of 10 reps?"
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "title": "Best CRM for small sales teams (2026)"
+        }
+      ],
+      "retrieved": [
+        {
+          "url": "https://community.salesforum.example/t/crm-for-10-reps/4182",
+          "domain": "community.salesforum.example",
+          "title": "What CRM for a team of 10 reps?",
+          "cited": true
+        },
+        {
+          "url": "https://www.smallbizsoftware.example/best-crm-small-teams",
+          "domain": "smallbizsoftware.example",
+          "title": "Best CRM for small sales teams (2026)",
+          "cited": true
+        }
+      ],
+      "fan_out": []
+    }
+  },
+  "created_at": "2026-12-23T09:26:00.000Z",
+  "duration_ms": 61252,
+  "cost_cents": 35,
+  "balance_after_cents": 195,
+  "cost_credits": 35,
+  "balance_credits": 195
+}

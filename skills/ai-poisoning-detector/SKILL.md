@@ -36,7 +36,7 @@ Useful flags: `--url URL` (repeatable, just these pages), `--max-pages 50`, `--d
 
 **If fetching fails** (sandbox, firewall, bot protection), use saved HTML:
 1. Fetch the homepage, key landing pages and a spread from the sitemap with any web tool that returns raw
-   HTML (for example Firecrawl with `formats: ["rawHtml"]`). Also fetch `/robots.txt` and `/llms.txt`.
+   HTML, not markdown or a summary. Also fetch `/robots.txt` and `/llms.txt`.
 2. Save pages as `<dir>/<name>.html`, the two text files as `robots.txt` and `llms.txt`, and write
    `<dir>/_urls.json` mapping file name to URL: `{"index.html": "https://example.com/"}`.
 3. Run `python3 <skill-dir>/scripts/scan.py --from-dir <dir> --site https://example.com`.

@@ -1,8 +1,6 @@
 {
   "request_id": "test-echo-1",
   "id": "test-echo-1",
-  "cached": false,
-  "cache_tier": "miss",
   "providers": [
     {
       "provider": "openai",
