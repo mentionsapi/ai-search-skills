@@ -1,5 +1,6 @@
 """Smoke tests for the mentions-check handler. No network — urlopen is mocked."""
 
+import io
 import json
 import os
 import sys
@@ -20,6 +21,50 @@ def _mock_response(body):
 def _sent_body(mock_urlopen):
     req = mock_urlopen.call_args[0][0]
     return json.loads(req.data.decode("utf-8"))
+
+
+def _http(code, body, headers=None):
+    return urllib.error.HTTPError(
+        "https://api.mentionsapi.com/v1/x", code, "x", headers or {}, io.BytesIO(json.dumps(body).encode())
+    )
+
+
+def _ok(body):
+    return _mock_response(json.dumps(body).encode("utf-8"))
+
+
+RUNNING = {"status": "running", "check_id": "chk_1", "retry_after_seconds": 10}
+DONE = {"id": "chk_1", "providers": {"chatgpt": {"mentioned": True}}}
+
+
+class Clock:
+    """Stands in for handler.time: sleeping moves the clock, nothing really waits."""
+
+    def __init__(self):
+        self.now = 0.0
+
+    def monotonic(self):
+        return self.now
+
+    def sleep(self, seconds):
+        self.now += seconds
+
+
+class Offline(unittest.TestCase):
+    """Runs a call against scripted answers and records every request."""
+
+    def call(self, fn, answers, *args, **kwargs):
+        self.clock = Clock()
+        with patch.dict(os.environ, {"MENTIONSAPI_KEY": "lvk_test"}), patch.object(
+            handler, "time", self.clock
+        ), patch.object(handler.urllib.request, "urlopen", side_effect=answers) as mock:
+            result = fn(*args, **kwargs)
+        self.requests = [c[0][0] for c in mock.call_args_list]
+        self.methods = [r.get_method() for r in self.requests]
+        return result
+
+    def body(self):
+        return json.loads(self.requests[0].data.decode("utf-8"))
 
 
 class TestAuth(unittest.TestCase):
@@ -105,6 +150,66 @@ class TestHttpErrors(unittest.TestCase):
         with patch.dict(os.environ, {"MENTIONSAPI_KEY": "lvk_bad"}):
             result = handler.check_mentions(query="q", brand="b")
         self.assertEqual(result["error"], "auth_invalid")
+
+
+class TestSlowChecks(Offline):
+    def test_a_running_check_is_collected_not_bought_again(self):
+        result = self.call(
+            handler.check_mentions, [_ok(RUNNING), _ok(RUNNING), _ok(DONE)], query="q", brand="b", runs=3
+        )
+        self.assertEqual(result, DONE)
+        self.assertEqual(self.methods, ["POST", "GET", "GET"])
+        self.assertIn("/v1/check/chk_1?wait=", self.requests[1].full_url)
+        self.assertIn("respond-async", self.requests[0].headers["Prefer"])
+
+    def test_out_of_time_returns_the_check_id(self):
+        result = self.call(
+            handler.check_mentions, [_ok(RUNNING)] * 50, query="q", brand="b", runs=7, wait_seconds=30
+        )
+        self.assertEqual((result["status"], result["check_id"]), ("running", "chk_1"))
+        self.assertIn("get_check_result", result["next_step"])
+        self.assertEqual(self.methods.count("POST"), 1)
+        self.assertLessEqual(self.clock.now, 30)
+
+    def test_get_check_result_never_posts(self):
+        self.assertEqual(self.call(handler.get_check_result, [_ok(DONE)], "chk_1"), DONE)
+        self.assertEqual(self.methods, ["GET"])
+
+    def test_collecting_survives_network_errors_and_rate_limits(self):
+        answers = [urllib.error.URLError("down"), _http(429, {"error": "rate_limited"}), _ok(DONE)]
+        self.assertEqual(self.call(handler.get_check_result, answers, "chk_1"), DONE)
+
+    def test_a_check_that_failed_on_the_rate_limit_is_not_reported_as_running(self):
+        failed = _http(429, {"error": {"code": "rate_limited"}, "check_id": "chk_1"})
+        result = self.call(handler.get_check_result, [failed], "chk_1")
+        self.assertEqual(result["error"], "rate_limit_exceeded")
+        self.assertNotIn("next_step", result)
+
+    def test_new_fields_are_sent(self):
+        self.call(
+            handler.check_mentions, [_ok(DONE)], query="q", brand="b", domain="b.com", include=["sentiment"]
+        )
+        self.assertEqual(self.body()["domain"], "b.com")
+        self.assertEqual(self.body()["include"], ["sentiment"])
+        self.assertNotIn("city", self.body())
+
+
+class TestSafeRetries(Offline):
+    def test_a_resend_reuses_the_idempotency_key(self):
+        busy = _http(409, {"error": "idempotency_in_progress"}, {"Retry-After": "3"})
+        result = self.call(handler.check_mentions, [TimeoutError("timed out"), busy, _ok(DONE)], query="q", brand="b")
+        self.assertEqual(result, DONE)
+        self.assertEqual(len({r.headers["Idempotency-key"] for r in self.requests}), 1)
+
+    def test_http_errors_are_not_resent(self):
+        result = self.call(handler.check_mentions, [_http(500, {"error": "x"})], query="q", brand="b")
+        self.assertEqual(result["error"], "HTTP 500")
+        self.assertEqual(len(self.requests), 1)
+
+    def test_feature_disabled_is_not_called_a_roadmap_mode(self):
+        for body in ({"error": "feature_disabled"}, {"error": {"code": "feature_disabled"}}):
+            result = self.call(handler.check_mentions, [_http(501, body)], query="q", brand="b")
+            self.assertEqual(result["error"], "feature_disabled")
 
 
 if __name__ == "__main__":

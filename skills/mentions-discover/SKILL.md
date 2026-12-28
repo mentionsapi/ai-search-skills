@@ -1,6 +1,6 @@
 ---
 name: mentions-discover
-version: 1.0.0
+version: 1.3.0
 description: Discover the queries worth tracking for a brand's AI visibility — informational, commercial, and comparison-intent prompts — via MentionsAPI.com. One tool, minimum surface area.
 license: MIT-0
 author: MentionsAPI
@@ -48,7 +48,7 @@ This call costs 165 credits. Confirm the brand (and industry, if known) before c
 
 ### `discover_queries` — 165 credits per call
 
-Return a ranked set of candidate queries to track for a brand, spanning informational, commercial, and comparison intents.
+Return a ranked set of candidate queries to track for a brand, spanning informational, commercial, comparison and transactional intents.
 
 Arguments:
 
@@ -71,7 +71,7 @@ Example response:
 }
 ```
 
-Feed the returned `query` strings into `mentions-check` (or `mentions-full`'s `check_mentions`) to measure visibility, or into `watch` to monitor them over time.
+Feed the returned `query` strings into `mentions-check` (or `mentions-full`'s `check_mentions`) to measure visibility, or into `mentions-full`'s `watch_brand` to monitor them over time.
 
 ## Authentication
 
@@ -87,10 +87,10 @@ Every call returns a Python dict. On success it's the API response; on failure i
 
 ## API reference
 
-- Endpoint reference: <https://mentionsapi.com/docs/api/check>
+- Endpoint reference: <https://mentionsapi.com/docs/api/discover>
 - OpenAPI spec: <https://mentionsapi.com/openapi.json>
-- Hosted MCP server (alternative to this skill): `npx @mentionsapi/mcp`
+- MCP server (alternative to this skill): `https://api.mentionsapi.com/mcp`, or run it locally with `npx @mentionsapi/mcp`
 
 ## Independence and trademarks
 
-MentionsAPI is an independent service and is not affiliated with, endorsed by, or sponsored by OpenAI, Anthropic, Google, Microsoft, or Perplexity. All product names are the property of their respective owners.
+MentionsAPI is an independent service and is not affiliated with, endorsed by, or sponsored by OpenAI, Anthropic, Google, Microsoft, Perplexity, or xAI. All product names are the property of their respective owners.

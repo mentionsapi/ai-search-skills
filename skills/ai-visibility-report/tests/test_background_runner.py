@@ -482,7 +482,7 @@ class TestClientBasics(RunnerCase):
         self.assertIn("(135 left, 165 needed)", str(cm.exception))
 
     def test_version(self):
-        self.assertEqual(m.CLIENT_VERSION, "1.2.0")
+        self.assertEqual(m.CLIENT_VERSION, "1.3.0")
 
 
 if __name__ == "__main__":

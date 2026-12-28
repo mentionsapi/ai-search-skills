@@ -29,7 +29,7 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlsplit
 
-CLIENT_VERSION = "1.2.0"
+CLIENT_VERSION = "1.3.0"
 REPO = "https://github.com/mentionsapi/ai-search-skills"
 API = os.environ.get("MENTIONSAPI_BASE", "https://api.mentionsapi.com").rstrip("/")
 FREE_CREDITS = 300

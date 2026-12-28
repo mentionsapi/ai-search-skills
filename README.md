@@ -40,9 +40,11 @@ For agents that should call MentionsAPI directly:
 
 | Skill | What it does |
 |---|---|
-| [`mentions-full`](skills/mentions-full) | Check mentions, ranks and citations across 7 AI surfaces, discover queries, compare brands, watch for changes |
-| [`mentions-check`](skills/mentions-check) | One tool: check a brand on one or all AI surfaces |
+| [`mentions-full`](skills/mentions-full) | Check mentions, ranks and citations across 8 AI surfaces, read past results, discover queries, compare brands, measure share of voice and trends, watch for changes |
+| [`mentions-check`](skills/mentions-check) | The smallest one: check a brand on one or several AI surfaces, once or repeatedly |
 | [`mentions-discover`](skills/mentions-discover) | Suggest the queries worth tracking for a brand |
+
+To set up an agent from scratch, point it at <https://mentionsapi.com/agent-onboarding/SKILL.md>.
 
 ## Install
 
@@ -93,7 +95,7 @@ Set the key as an environment variable. Don't paste it into a chat. The skills a
 
 - **300 free credits** on signup, no card.
 - **$5/month** for 1,000 credits, or **$54/year** for 12,000, plus top-up packs of 1,000 credits ($4 on Monthly, $3 on Annual). Top-ups need a paid plan.
-- Credits per live call: Google AI Overview 15, Bing Copilot 15, ChatGPT 35, Gemini 35, Google AI Mode 35, Grok 35, Perplexity 85, all six live engines 165. A full ChatGPT answer through the model API: about 80; four engines at once: 250.
+- Credits per live call: Google AI Overview 15, Microsoft Copilot 15, ChatGPT 35, Gemini 35, Google AI Mode 35, Grok 35, Perplexity 85, all six live engines 165. A full ChatGPT answer through the model API: about 80; four engines at once: 250.
 - Full agency runs are priced per check (165 credits) and need a paid plan: a 5-question report is 825 credits, a 3-question pitch against 2 competitors 1,485, a 20-client roster 3,300.
 - Surfaces that fail to answer are refunded.
 
@@ -122,4 +124,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: [SECURITY.md](SECURITY
 
 ## Independence and trademarks
 
-MentionsAPI is made by the author of these skills. It is an independent service, not affiliated with, endorsed by or sponsored by OpenAI, Anthropic, Google, Microsoft or Perplexity. "ChatGPT" is a trademark of OpenAI; "Claude" of Anthropic; "Gemini" and "AI Overviews" of Google; "Copilot" of Microsoft; "Perplexity" of Perplexity AI.
+MentionsAPI is made by the author of these skills. It is an independent service, not affiliated with, endorsed by or sponsored by OpenAI, Anthropic, Google, Microsoft, Perplexity or xAI. "ChatGPT" is a trademark of OpenAI; "Claude" of Anthropic; "Gemini" and "AI Overviews" of Google; "Copilot" of Microsoft; "Perplexity" of Perplexity AI; "Grok" of xAI.

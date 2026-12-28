@@ -6,7 +6,7 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = "https://github.com/mentionsapi/ai-search-skills"
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 # The order the README uses: problem skills, then the agency skills, then the API toolkit skills.
 ORDER = ["citation-sniper", "citation-heist", "ai-default-stack", "ai-shopper-test", "open-lanes",
          "ai-leaderboard", "ai-poisoning-detector", "what-ai-says-about-me",
