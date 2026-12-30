@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mentionsapi": {
+      "type": "http",
+      "url": "https://api.mentionsapi.com/mcp"
+    }
+  }
+}

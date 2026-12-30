@@ -1,0 +1,25 @@
+{
+  "name": "mentionsapi",
+  "displayName": "MentionsAPI: Live AI Answer Checks",
+  "version": "1.0.0",
+  "description": "See what ChatGPT, Gemini, Perplexity, Google's AI answers and Copilot say when buyers ask about your category: whether your brand is named, in what position, and which pages are cited. Includes skills for winning a citation, client reports and pitch pages. Needs a MentionsAPI account; checks use credits.",
+  "author": {
+    "name": "MentionsAPI",
+    "email": "support@mentionsapi.com",
+    "url": "https://mentionsapi.com"
+  },
+  "homepage": "https://mentionsapi.com/docs/mcp",
+  "repository": "https://github.com/mentionsapi/ai-search-skills",
+  "license": "MIT-0",
+  "keywords": [
+    "ai-visibility",
+    "geo",
+    "aeo",
+    "seo",
+    "brand-monitoring",
+    "citations",
+    "chatgpt",
+    "ai-overviews"
+  ],
+  "privacyPolicyUrl": "https://mentionsapi.com/legal/privacy"
+}
